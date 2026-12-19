@@ -1,0 +1,33 @@
+name: "College of Charleston"
+aliases: []
+state: "SC"
+aidPage: "https://charleston.edu/cost-aid/fafsa.php"
+aidEmail: "financialaid@charleston.edu"
+phone: "843-953-5540"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/collegeofcharleston"
+  - name: "Facebook"
+    url: "https://www.facebook.com/collegeofcharleston"
+  - name: "X"
+    url: "https://x.com/CofC"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "College of Charleston financial aid page"
+    url: "https://charleston.edu/cost-aid/fafsa.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

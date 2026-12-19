@@ -1,0 +1,34 @@
+name: "University of Rochester"
+aliases: []
+state: "NY"
+aidPage: "https://www.rochester.edu/financial-aid/prospective-undergraduates/"
+aidEmail: "finaid@rochester.edu"
+phone: "585-275-3226"
+contactPage: "https://www.rochester.edu/financial-aid/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Rochester is extending its Early Decision aid deadline and will post the new date once the form is back."
+sources:
+  - title: "University of Rochester financial aid page"
+    url: "https://www.rochester.edu/financial-aid/css-profile/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED2"
+    date: "2027-01-05"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Rochester is extending its Early Decision aid deadline and will post the new date once the form is back."

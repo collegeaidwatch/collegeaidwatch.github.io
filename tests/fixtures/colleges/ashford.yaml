@@ -1,0 +1,10 @@
+name: Example Ashford College
+state: MA
+aidPage: https://aid.example.edu/ashford
+status: accepting_late
+summary: Ashford will accept late CSS Profiles without penalty once the form is back.
+sources: [{title: Ashford aid office notice, url: https://aid.example.edu/ashford}]
+verification: {type: official, date: "2026-12-18"}
+international: included
+deadlines: [{round: ED2, date: "2027-01-05"}, {round: RD, date: "2027-02-01"}]
+history: [{date: "2026-12-18", status: accepting_late, summary: Accepting late forms.}]

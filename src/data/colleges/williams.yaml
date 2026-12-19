@@ -1,0 +1,28 @@
+name: "Williams College"
+aliases: []
+state: "MA"
+aidPage: "https://www.williams.edu/financial-aid/"
+aidEmail: "finaid@williams.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Williams moved its Regular Decision aid deadline to January 15, 2027. The admission application is still due January 4."
+sources:
+  - title: "Williams College statement"
+    url: "https://www.williams.edu/admission-aid/apply/deadlines/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "RD"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Williams moved its Regular Decision aid deadline to January 15, 2027. The admission application is still due January 4."

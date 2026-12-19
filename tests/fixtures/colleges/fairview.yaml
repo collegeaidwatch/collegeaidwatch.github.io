@@ -1,0 +1,7 @@
+name: Example Fairview College
+state: ME
+aidPage: https://aid.example.edu/fair
+status: wait
+summary: Fairview asks students to submit the form as soon as it returns.
+verification: {type: student, date: "2026-12-15"}
+history: [{date: "2026-12-15", status: wait}]

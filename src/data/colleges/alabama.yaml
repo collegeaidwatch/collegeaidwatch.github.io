@@ -1,0 +1,32 @@
+name: "University of Alabama"
+aliases:
+  - "Bama"
+state: "AL"
+aidPage: "https://afford.ua.edu/financial-aid/"
+aidEmail: null
+phone: null
+contactPage: "https://afford.ua.edu/contact/financial-aid/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/ua_admissions"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UAStudentFinancialAid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Alabama financial aid page"
+    url: "https://afford.ua.edu/financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

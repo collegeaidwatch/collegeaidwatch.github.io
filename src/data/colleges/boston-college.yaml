@@ -1,0 +1,43 @@
+name: "Boston College"
+aliases:
+  - "BC"
+state: "MA"
+aidPage: "https://www.bc.edu/content/bc-web/offices/student-services/financial-aid/css-profile-updates.html"
+aidEmail: "studentservices@bc.edu"
+phone: "800-294-0294"
+contactPage: "https://www.bc.edu/content/bc-web/offices/student-services/financial-aid/contact.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/bcstudentserv"
+  - name: "Facebook"
+    url: "https://www.facebook.com/BCstserv"
+  - name: "X"
+    url: "https://x.com/bc_studentserv"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "unchanged"
+summary: "Boston College says its published aid deadlines have not changed. Early Decision I applicants can use BC's own form and document portal."
+sources:
+  - title: "Boston College financial aid page"
+    url: "https://www.bc.edu/content/bc-web/offices/student-services/financial-aid/css-profile-updates.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "excluded"
+internationalNote: "BC does not offer need-based aid to students who are not US citizens or permanent residents."
+deadlines:
+  - round: "ED"
+    date: "2026-11-01"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-04"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "unchanged"
+    summary: "Boston College says its published aid deadlines have not changed. Early Decision I applicants can use BC's own form and document portal."

@@ -1,0 +1,12 @@
+name: "City College of New York"
+aliases:
+  - "CUNY"
+  - "CCNY"
+state: "NY"
+aidPage: "https://www.ccny.cuny.edu/financialaid"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+status: "unchecked"

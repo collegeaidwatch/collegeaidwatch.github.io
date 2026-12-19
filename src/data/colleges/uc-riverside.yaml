@@ -1,0 +1,31 @@
+name: "University of California, Riverside"
+aliases:
+  - "UCR"
+  - "UC Riverside"
+state: "CA"
+aidPage: "https://financialaid.ucr.edu/applying-for-aid"
+aidEmail: "finaid@ucr.edu"
+phone: "951-827-3878"
+contactPage: "https://financialaid.ucr.edu/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/ucrfinaid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of California, Riverside financial aid page"
+    url: "https://financialaid.ucr.edu/applying-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

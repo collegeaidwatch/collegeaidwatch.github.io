@@ -1,0 +1,32 @@
+name: "Virginia Commonwealth University"
+aliases:
+  - "VCU"
+state: "VA"
+aidPage: "https://admissions.vcu.edu/cost-aid/scholarships-funding/first-year-scholarships/"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/vcuadmissions"
+  - name: "Facebook"
+    url: "https://www.facebook.com/VCUAdmissions"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Virginia Commonwealth University financial aid page"
+    url: "https://admissions.vcu.edu/cost-aid/scholarships-funding/first-year-scholarships/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

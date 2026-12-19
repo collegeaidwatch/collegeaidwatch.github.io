@@ -1,0 +1,34 @@
+name: "Southern Methodist University"
+aliases:
+  - "SMU"
+state: "TX"
+aidPage: "https://www.smu.edu/enrollment-services/student-financial-services/apply-for-aid"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/smudallas"
+  - name: "Facebook"
+    url: "https://www.facebook.com/smudallas"
+  - name: "X"
+    url: "https://x.com/smu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "SMU has noted the outage but has not announced a deadline change."
+sources:
+  - title: "Southern Methodist University financial aid page"
+    url: "https://www.smu.edu/enrollment-services/student-financial-services/apply-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "SMU has noted the outage but has not announced a deadline change."

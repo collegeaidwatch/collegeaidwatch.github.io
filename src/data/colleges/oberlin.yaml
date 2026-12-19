@@ -1,0 +1,30 @@
+name: "Oberlin College"
+aliases: []
+state: "OH"
+aidPage: "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-prospective-students"
+aidEmail: "financial.aid@oberlin.edu"
+phone: "440-775-8142"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 24 to January 1"
+status: "wait"
+summary: "Oberlin asks applicants to send all other aid documents now and the CSS Profile once it is back."
+sources:
+  - title: "Oberlin College financial aid page"
+    url: "https://www.oberlin.edu/admissions-and-aid/financial-aid/applying-aid-prospective-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "International students who cannot submit the CSS Profile may use Oberlin's accepted international aid form instead."
+deadlines:
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "wait"
+    summary: "Oberlin asks applicants to send all other aid documents now and the CSS Profile once it is back."

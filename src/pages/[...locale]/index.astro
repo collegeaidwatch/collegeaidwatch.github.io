@@ -1,0 +1,80 @@
+---
+import Page from '../../layouts/Page.astro';
+import Tag from '../../components/Tag.astro';
+import { getColleges, getStats, getUpdates, isNews } from '../../lib/data.ts';
+import { formatDate, link, localePaths, toLocale, translator, type Key } from '../../i18n/index.ts';
+
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const colleges = await getColleges();
+const stats = getStats(colleges);
+const updates = getUpdates(colleges).filter((u) => isNews(u.status)).slice(0, 5);
+const help: [Key, Key, string][] = [
+  ['help.now', 'home.now', '/guides/what-to-do-now/'],
+  ['help.email', 'home.email', '/email/'],
+  ['help.ready', 'home.ready', '/guides/get-ready/'],
+  ['help.intl', 'home.intl', '/guides/international/'],
+  ['help.scams', 'home.scams', '/guides/avoid-scams/'],
+];
+---
+<Page locale={locale} path="/" title={t('home.title')} description={t('home.description')}>
+  <div class="text">
+    <h1>{t('home.title')}</h1>
+    <p class="intro">{t('home.intro')}</p>
+  </div>
+  <form action={link(locale, '/colleges/')} method="get" role="search">
+    <label for="q">{t('search.label')}</label>
+    <div class="search">
+      <input id="q" name="q" type="search" autocomplete="off" />
+      <button class="button">{t('search.button')}</button>
+    </div>
+  </form>
+  <p class="all"><a href={link(locale, '/colleges/')}>{t('home.browse', { n: stats.listed })}</a></p>
+  {stats.checked ? <>
+    <dl class="stats">
+      <div><dt>{t('stats.checked')}</dt><dd>{t('stats.of', stats)}</dd></div>
+      <div><dt>{t('stats.flexible')}</dt><dd>{stats.flexible}</dd></div>
+      <div><dt>{t('stats.extended')}</dt><dd>{stats.extended}</dd></div>
+      <div><dt>{t('stats.none')}</dt><dd>{stats.none}</dd></div>
+      {stats.notRequired > 0 && <div><dt>{t('stats.notRequired')}</dt><dd>{stats.notRequired}</dd></div>}
+    </dl>
+    <p class="soft small">{t('home.updated', { date: formatDate(locale, stats.updated) })}</p>
+  </> : <p class="text soft">{t('home.statsNone', stats)}</p>}
+
+  <div class="columns">
+    {updates.length > 0 && <section>
+      <h2>{t('home.updates')}</h2>
+      <ul class="updates">
+        {updates.map((u) => <li>
+          <a href={link(locale, `/colleges/${u.slug}/`)}><bdi>{u.name}</bdi></a>
+          <span class="line"><Tag status={u.status} locale={locale} reported={u.reported} /> <time class="soft small" datetime={u.date}>{formatDate(locale, u.date, 'short')}</time></span>
+        </li>)}
+      </ul>
+      <p class="all"><a href={link(locale, '/updates/')}>{t('home.more')}</a></p>
+    </section>}
+    <section>
+      <h2>{t('home.help')}</h2>
+      <dl class="help">
+        {help.map(([label, text, href]) => <><dt><a href={link(locale, href)}>{t(label)}</a></dt><dd>{t(text)}</dd></>)}
+      </dl>
+    </section>
+  </div>
+</Page>
+<style>
+  .intro { margin-block: .6rem 1.4rem; font-size: 1.125rem; }
+  .all { margin-block: .3rem .8rem; }
+  .all a { display: inline-block; padding-block: .5rem; }
+  .updates { list-style: none; padding: 0; margin: 0; border-block-start: 1px solid var(--line); }
+  .updates li { margin: 0; padding-block: .6rem; border-block-end: 1px solid var(--line); }
+  .line { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-block-start: .25rem; }
+  .stats { max-width: 34rem; margin-block: 0 .6rem; }
+  .stats div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .2rem; }
+  .stats dd { margin: 0; font-weight: 600; white-space: nowrap; }
+  .help { margin: 0; border-block-start: 1px solid var(--line); }
+  .help dt { padding-block-start: .6rem; font-weight: 600; }
+  .help dd { margin: 0; padding-block-end: .7rem; border-block-end: 1px solid var(--line); }
+  @media (min-width: 46rem) {
+    .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+  }
+</style>

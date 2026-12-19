@@ -1,0 +1,29 @@
+name: "Worcester Polytechnic Institute"
+aliases:
+  - "WPI"
+state: "MA"
+aidPage: "https://www.wpi.edu/news/announcements/css-profile-outage-update"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "no_penalty"
+summary: "WPI says US Early Action I applicants who file late because of the outage will see no financial impact. Everyone else should follow their published aid deadlines."
+sources:
+  - title: "Worcester Polytechnic Institute statement"
+    url: "https://www.wpi.edu/news/announcements/css-profile-outage-update"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "EA"
+newDeadline: null
+international: "excluded"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "WPI says US Early Action I applicants who file late because of the outage will see no financial impact. Everyone else should follow their published aid deadlines."

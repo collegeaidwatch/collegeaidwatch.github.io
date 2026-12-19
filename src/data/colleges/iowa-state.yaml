@@ -1,0 +1,13 @@
+name: "Iowa State University"
+state: "IA"
+aidPage: "https://financialaid.iastate.edu/applying-for-aid/new-students/"
+aidEmail: "financialaid@iastate.edu"
+phone: "515-294-2223"
+contactPage: "https://financialaid.iastate.edu/about-us/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/IAStateFinAid"
+  - name: "X"
+    url: "https://x.com/IAStateFinAid"
+contactChecked: "2026-12-19"
+status: "unchecked"

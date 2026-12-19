@@ -1,0 +1,31 @@
+name: "Stevens Institute of Technology"
+aliases: []
+state: "NJ"
+aidPage: "https://www.stevens.edu/admissions/tuition-and-financial-aid/applying-for-aid"
+aidEmail: "financialaid@stevens.edu"
+phone: null
+contactPage: "https://www.stevens.edu/admissions/tuition-and-financial-aid/contact-financial-aid"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/followstevens"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Stevens1870"
+  - name: "X"
+    url: "https://x.com/followstevens"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

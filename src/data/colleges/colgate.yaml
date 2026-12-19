@@ -1,0 +1,36 @@
+name: "Colgate University"
+aliases: []
+state: "NY"
+aidPage: "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+aidEmail: "finaid@colgate.edu"
+phone: "315-228-7431"
+contactPage: "https://www.colgate.edu/admission-aid/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/colgateuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/colgateuniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "unchanged"
+summary: "Colgate expects Early Decision II and Regular Decision applicants to submit by the published deadlines once service returns."
+sources:
+  - title: "Colgate University financial aid page"
+    url: "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "unchanged"
+    summary: "Colgate expects Early Decision II and Regular Decision applicants to submit by the published deadlines once service returns."

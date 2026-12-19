@@ -1,0 +1,39 @@
+name: "Swarthmore College"
+aliases: []
+state: "PA"
+aidPage: "https://www.swarthmore.edu/financial-aid"
+aidEmail: "finaid@swarthmore.edu"
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/swarthmorecollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/SwarthmoreCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Swarthmore moved its CSS Profile and document deadline to January 15 for Winter Early Decision and Regular Decision. Upload tax documents in the applicant portal, not IDOC."
+sources:
+  - title: "Swarthmore College financial aid page"
+    url: "https://www.swarthmore.edu/financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Swarthmore moved its CSS Profile and document deadline to January 15 for Winter Early Decision and Regular Decision. Upload tax documents in the applicant portal, not IDOC."

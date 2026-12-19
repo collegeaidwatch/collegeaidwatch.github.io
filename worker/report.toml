@@ -1,0 +1,6 @@
+name = "aid-report"
+main = "report.ts"
+compatibility_date = "2026-12-01"
+[vars]
+SITE = "https://collegeaidwatch.github.io"
+REPO = "collegeaidwatch/reports"

@@ -1,0 +1,39 @@
+name: "Whitman College"
+aliases: []
+state: "WA"
+aidPage: "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/how-to-apply-for-financial-aid"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "no_penalty"
+summary: "Whitman will not penalize you for a delay in submitting the CSS Profile caused by the outage."
+sources:
+  - title: "Whitman College financial aid page"
+    url: "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/how-to-apply-for-financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "EA"
+    date: "2026-12-01"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-05"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Whitman will not penalize you for a delay in submitting the CSS Profile caused by the outage."

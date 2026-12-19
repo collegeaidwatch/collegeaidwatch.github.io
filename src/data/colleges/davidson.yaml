@@ -1,0 +1,33 @@
+name: "Davidson College"
+aliases: []
+state: "NC"
+aidPage: "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/prospective-students"
+aidEmail: "financialaidoffice@davidson.edu"
+phone: "704-894-2232"
+contactPage: "https://www.davidson.edu/admission-and-financial-aid/financial-aid/contact-financial-aid"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/davidsoncollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/davidsoncollege.nc"
+  - name: "X"
+    url: "https://x.com/dcadmission"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Davidson says it will be flexible about CSS Profiles delayed by the outage."
+sources:
+  - title: "Davidson College financial aid page"
+    url: "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/prospective-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Davidson says it will be flexible about CSS Profiles delayed by the outage."

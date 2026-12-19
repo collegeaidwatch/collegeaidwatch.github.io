@@ -1,0 +1,12 @@
+name: "North Carolina State University"
+aliases:
+  - "NC State"
+  - "NCSU"
+state: "NC"
+aidPage: "https://packessentials.dasa.ncsu.edu/resource/apply-for-financial-aid/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+status: "unchecked"

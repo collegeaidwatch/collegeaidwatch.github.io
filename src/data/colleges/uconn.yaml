@@ -1,0 +1,28 @@
+name: "University of Connecticut"
+aliases:
+  - "UConn"
+state: "CT"
+aidPage: "https://financialaid.uconn.edu/future-huskies/"
+aidEmail: "onestop@uconn.edu"
+phone: "860-486-1111"
+contactPage: "https://financialaid.uconn.edu/contact-information/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Connecticut financial aid page"
+    url: "https://financialaid.uconn.edu/future-huskies/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

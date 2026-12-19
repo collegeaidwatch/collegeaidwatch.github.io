@@ -1,0 +1,27 @@
+name: "Bowling Green State University"
+aliases: []
+state: "OH"
+aidPage: "https://www.bgsu.edu/financial-aid/apply.html"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Bowling Green State University financial aid page"
+    url: "https://www.bgsu.edu/financial-aid/apply.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

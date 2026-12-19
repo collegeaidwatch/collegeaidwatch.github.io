@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-review/
+.astro/
+test-results/
+playwright-report/
+monitor-state/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.pem
+*.key
+*.p12

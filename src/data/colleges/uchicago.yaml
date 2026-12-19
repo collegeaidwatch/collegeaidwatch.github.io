@@ -1,0 +1,40 @@
+name: "University of Chicago"
+aliases:
+  - "UChicago"
+state: "IL"
+aidPage: "https://financialaid.uchicago.edu/undergraduate/the-application-process/prospective-and-transfer-students/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "UChicago uses the FAFSA and its own Financial Aid Worksheet, not the CSS Profile."
+sources:
+  - title: "University of Chicago financial aid page"
+    url: "https://financialaid.uchicago.edu/undergraduate/the-application-process/prospective-and-transfer-students/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-16"
+    for: "all"
+  - round: "EA"
+    date: "2026-11-16"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "UChicago uses the FAFSA and its own Financial Aid Worksheet, not the CSS Profile."

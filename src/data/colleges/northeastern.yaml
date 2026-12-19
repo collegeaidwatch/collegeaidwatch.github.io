@@ -1,0 +1,27 @@
+name: "Northeastern University"
+aliases: []
+state: "MA"
+aidPage: "https://studentfinance.northeastern.edu/news-and-announcements/"
+aidEmail: null
+phone: null
+contactPage: "https://studentfinance.northeastern.edu/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Northeastern says the delay will not affect admission or aid eligibility, and that it will be flexible."
+sources:
+  - title: "Northeastern University financial aid page"
+    url: "https://studentfinance.northeastern.edu/news-and-announcements/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "The same notice appears on Northeastern's page for international students."
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Northeastern says the delay will not affect admission or aid eligibility, and that it will be flexible."

@@ -1,0 +1,27 @@
+name: "Brandeis University"
+aliases: []
+state: "MA"
+aidPage: "https://www.brandeis.edu/student-financial-services/"
+aidEmail: "finaid@brandeis.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "A student reports that Brandeis will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."
+sources:
+  - title: "Brandeis financial aid page"
+    url: "https://www.brandeis.edu/student-financial-services/"
+verification:
+  type: "student"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "A student reports that Brandeis will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."

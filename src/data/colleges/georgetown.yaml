@@ -1,0 +1,32 @@
+name: "Georgetown University"
+aliases: []
+state: "DC"
+aidPage: "https://finaid.georgetown.edu/undergrad/first-year/"
+aidEmail: "finfront@georgetown.edu"
+phone: "202-687-4547"
+contactPage: "https://finaid.georgetown.edu/contact-us/"
+social:
+  - name: "Facebook"
+    url: "https://www.facebook.com/GeorgetownOSFS"
+  - name: "X"
+    url: "https://x.com/GeorgetownOSFS"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

@@ -1,0 +1,28 @@
+name: "University of Central Florida"
+aliases:
+  - "UCF"
+state: "FL"
+aidPage: "https://www.ucf.edu/financial-aid/apply/"
+aidEmail: "finaid@ucf.edu"
+phone: "844-376-9160"
+contactPage: "https://www.ucf.edu/financial-aid/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Central Florida financial aid page"
+    url: "https://www.ucf.edu/financial-aid/apply/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

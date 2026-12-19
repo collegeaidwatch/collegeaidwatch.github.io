@@ -1,0 +1,33 @@
+name: "Clark Atlanta University"
+aliases: []
+state: "GA"
+aidPage: "https://www.cau.edu/admissions/tuition-aid-scholarships"
+aidEmail: "finaid@cau.edu"
+phone: "404-880-8992"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/cau1988"
+  - name: "Facebook"
+    url: "https://www.facebook.com/ClarkAtlantaUniversity"
+  - name: "X"
+    url: "https://x.com/CAU"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Clark Atlanta University financial aid page"
+    url: "https://www.cau.edu/admissions/tuition-aid-scholarships"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,31 @@
+name: "University of Dayton"
+aliases: []
+state: "OH"
+aidPage: "https://udayton.edu/tuition-aid/fafsa/index.php"
+aidEmail: "finaid@udayton.edu"
+phone: null
+contactPage: "https://udayton.edu/tuition-aid/contact.php"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/universityofdayton"
+  - name: "Facebook"
+    url: "https://www.facebook.com/univofdayton"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Dayton financial aid page"
+    url: "https://udayton.edu/tuition-aid/fafsa/index.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

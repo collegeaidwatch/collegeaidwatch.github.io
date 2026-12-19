@@ -1,0 +1,38 @@
+name: "Bryn Mawr College"
+aliases: []
+state: "PA"
+aidPage: "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/apply-financial-aid"
+aidEmail: "finaid@brynmawr.edu"
+phone: "610-526-5245"
+contactPage: "https://www.brynmawr.edu/admissions-aid/tuition-financial-aid/contact-your-financial-aid-counselor"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/brynmawrcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/BrynMawrCollege"
+contactChecked: "2026-12-19"
+officeClosed: "Closed until January 4"
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-01"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

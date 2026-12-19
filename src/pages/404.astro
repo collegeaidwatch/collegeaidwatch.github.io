@@ -1,0 +1,10 @@
+---
+import Page from '../layouts/Page.astro';
+import { translator } from '../i18n/index.ts';
+const t = translator('en');
+---
+<Page locale="en" path="/404/" title={t('notfound.title')} description={t('notfound.text')}>
+  <h1>{t('notfound.title')}</h1>
+  <p>{t('notfound.text')}</p>
+  <p><a href="/colleges/">{t('nav.colleges')}</a></p>
+</Page>

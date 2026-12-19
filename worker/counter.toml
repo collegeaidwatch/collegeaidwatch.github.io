@@ -1,0 +1,17 @@
+name = "aid-counter"
+main = "counter.ts"
+compatibility_date = "2026-12-01"
+[observability]
+enabled = false
+[vars]
+SITE = "https://collegeaidwatch.github.io"
+[[d1_databases]]
+binding = "DB"
+database_name = "aid-counter"
+database_id = "576c0a5e-faf1-4d36-8be7-7d2e8bfd2557"
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+[ratelimits.simple]
+limit = 60
+period = 60

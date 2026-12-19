@@ -1,0 +1,32 @@
+name: "San Diego State University"
+aliases:
+  - "SDSU"
+state: "CA"
+aidPage: "https://sacd.sdsu.edu/financial-aid"
+aidEmail: null
+phone: null
+contactPage: "https://sacd.sdsu.edu/financial-aid/contact-us"
+social:
+  - name: "Facebook"
+    url: "https://www.facebook.com/sdsufinaid"
+  - name: "X"
+    url: "https://x.com/SDSUFinAid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "San Diego State University financial aid page"
+    url: "https://sacd.sdsu.edu/financial-aid/glossary"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

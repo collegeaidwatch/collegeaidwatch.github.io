@@ -1,0 +1,40 @@
+name: "Rice University"
+aliases: []
+state: "TX"
+aidPage: "https://financialaid.rice.edu/apply-aid/first-year-domestic-applicants"
+aidEmail: "fina@rice.edu"
+phone: "713-348-4958"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/riceuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/riceuniversity"
+  - name: "X"
+    url: "https://x.com/riceuniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

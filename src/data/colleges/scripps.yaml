@@ -1,0 +1,33 @@
+name: "Scripps College"
+aliases: []
+state: "CA"
+aidPage: "https://www.scrippscollege.edu/financialaid/information-for-prospective-students"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/scrippscollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/scrippscollege"
+  - name: "X"
+    url: "https://x.com/scrippscollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Scripps will be flexible with applicants affected by the outage. Complete the other aid requirements in the meantime."
+sources:
+  - title: "Scripps College financial aid page"
+    url: "https://www.scrippscollege.edu/financialaid/information-for-prospective-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Scripps will be flexible with applicants affected by the outage. Complete the other aid requirements in the meantime."

@@ -1,0 +1,17 @@
+---
+import { formatDate, translator, type Locale } from '../i18n/index.ts';
+import { outage } from '../lib/data.ts';
+import { daysBetween, localToday, nextDeadline, roundShort, type Deadline } from '../lib/tracker.ts';
+const { deadlines, locale } = Astro.props as { deadlines: Deadline[]; locale: Locale };
+const t = translator(locale);
+const today = localToday();
+const next = nextDeadline(deadlines, today);
+const days = next ? daysBetween(today, next.date) : 0;
+const when = days === 0 ? t('deadline.today') : days === 1 ? t('deadline.tomorrow') : t('deadline.days', { n: days });
+const early = next && outage.state === 'offline' && outage.reopenExpected && next.date < outage.reopenExpected;
+---
+{next && <>
+  <span class="when"><bdi>{roundShort(next.round)}</bdi>{' '}<bdi>{formatDate(locale, next.date, 'short')}</bdi></span>
+  <span class="left">{early ? t('deadline.before') : when}</span>
+  {next.for !== 'all' && <span class="left">{t(`short.${next.for}`)}</span>}
+</>}

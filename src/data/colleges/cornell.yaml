@@ -1,0 +1,39 @@
+name: "Cornell University"
+aliases: []
+state: "NY"
+aidPage: "https://finaid.cornell.edu/"
+aidEmail: "finaid@cornell.edu"
+phone: "607-255-5145"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Cornell says the outage will not affect admission decisions or aid offers."
+sources:
+  - title: "Cornell University financial aid page"
+    url: "https://finaid.cornell.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "us"
+  - round: "RD"
+    date: "2027-02-15"
+    for: "us"
+  - round: "ED"
+    date: "2026-11-01"
+    for: "international"
+  - round: "RD"
+    date: "2027-01-02"
+    for: "international"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Cornell says the outage will not affect admission decisions or aid offers."

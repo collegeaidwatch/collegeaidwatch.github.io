@@ -1,0 +1,31 @@
+name: "Kennesaw State University"
+aliases: []
+state: "GA"
+aidPage: "https://campus.kennesaw.edu/current-students/financial-aid/student-resources/how-to-apply.php"
+aidEmail: "finaid@kennesaw.edu"
+phone: "470-578-4636"
+contactPage: "https://campus.kennesaw.edu/current-students/financial-aid/contact-us.php"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/kennesawstateuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/KennesawStateUniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Kennesaw State University financial aid page"
+    url: "https://campus.kennesaw.edu/current-students/financial-aid/student-resources/how-to-apply.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

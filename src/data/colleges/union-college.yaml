@@ -1,0 +1,32 @@
+name: "Union College (New York)"
+aliases: []
+state: "NY"
+aidPage: "https://www.union.edu/financial-aid-family-financing/apply-financial-aid/new-students"
+aidEmail: "finaid@union.edu"
+phone: "518-388-6123"
+contactPage: "https://www.union.edu/financial-aid-family-financing/contact-financial-aid"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/unioncollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/unioncollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

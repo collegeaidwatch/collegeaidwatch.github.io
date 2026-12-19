@@ -1,0 +1,27 @@
+name: "Grand Valley State University"
+aliases: []
+state: "MI"
+aidPage: "https://www.gvsu.edu/financialaid/applying-for-financial-aid-64.htm"
+aidEmail: "finaid@gvsu.edu"
+phone: "616-331-3234"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Grand Valley State University financial aid page"
+    url: "https://www.gvsu.edu/financialaid/applying-for-financial-aid-64.htm"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

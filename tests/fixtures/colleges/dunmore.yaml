@@ -1,0 +1,9 @@
+name: Example Dunmore Institute of Technology
+aliases: [DIT]
+state: CA
+aidPage: https://aid.example.edu/dunmore
+status: no_penalty
+summary: Dunmore will not penalize applicants for delays caused by the outage.
+verification: {type: email, date: "2026-12-16"}
+deadlines: [{round: EA, date: "2026-12-21"}]
+history: [{date: "2026-12-16", status: no_penalty, summary: No penalty for delays.}]

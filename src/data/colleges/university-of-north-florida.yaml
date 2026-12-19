@@ -1,0 +1,27 @@
+name: "University of North Florida"
+aliases: []
+state: "FL"
+aidPage: "https://www.unf.edu/financialaid/checklist.html"
+aidEmail: "onestop@unf.edu"
+phone: null
+contactPage: "https://www.unf.edu/financialaid/contact.html"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of North Florida financial aid page"
+    url: "https://www.unf.edu/financialaid/checklist.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

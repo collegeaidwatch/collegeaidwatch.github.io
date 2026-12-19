@@ -1,0 +1,68 @@
+---
+import Page from '../../layouts/Page.astro';
+import { getColleges } from '../../lib/data.ts';
+import { REPORT_URL } from '../../config.ts';
+import { writeEmail } from '../../lib/email.ts';
+import { ROUNDS } from '../../lib/schema.ts';
+import { link, localePaths, toLocale, translator } from '../../i18n/index.ts';
+
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const colleges = await getColleges();
+const blank = writeEmail({ college: '', firstName: '', round: '', applicant: '', deadline: '' });
+---
+<Page locale={locale} path="/email/" title={t('email.title')} description={t('email.description')}>
+  <div class="text">
+    <h1>{t('email.title')}</h1>
+    <p class="intro">{t('email.intro')}</p>
+    {new Date().toISOString() < '2027-01-04' && <p><strong>{t('email.closures')}</strong></p>}
+  </div>
+  <div class="two">
+    <form id="email-form" class="needs-js">
+      <div><label for="college">{t('email.college')}</label>
+        <select id="college" name="college"><option value="">{t('email.choose')}</option>
+          {colleges.map((c) => <option value={c.slug} data-email={c.aidEmail} data-page={c.aidPage}>{c.name}</option>)}
+        </select></div>
+      <div><label for="firstName">{t('email.firstName')}</label><input id="firstName" name="firstName" type="text" maxlength="40" autocomplete="given-name" /></div>
+      <div><label for="round">{t('email.round')}</label>
+        <select id="round" name="round"><option value="">{t('email.notSure')}</option>{ROUNDS.map((r) => <option value={r}>{t(`round.${r}`)}</option>)}</select></div>
+      <div><label for="applicant">{t('email.applicant')}</label>
+        <select id="applicant" name="applicant"><option value="">{t('email.notSure')}</option><option value="us">{t('email.us')}</option><option value="international">{t('email.intl')}</option></select></div>
+      <div><label for="deadline">{t('email.deadline')}</label><input id="deadline" name="deadline" type="date" /></div>
+    </form>
+    <section aria-labelledby="yours">
+      <h2 id="yours">{t('email.yours')}</h2>
+      {locale !== 'en' && <p class="soft small">{t('email.english')}</p>}
+      <p id="address" hidden>{t('email.to')}: <a></a></p>
+      <p id="find" class="needs-js" hidden><a>{t('email.findAddress')}</a></p>
+      <label for="subject">{t('email.subject')}</label>
+      <input id="subject" type="text" lang="en" dir="ltr" readonly value={blank.subject} />
+      <label for="message">{t('email.message')}</label>
+      <textarea id="message" lang="en" dir="ltr" rows="17">{blank.body}</textarea>
+      <p class="actions needs-js">
+        <button type="button" class="button" id="copy" data-done={t('email.copied')} data-failed={t('email.copyFailed')}>{t('email.copy')}</button>
+        <a class="button plain" id="open" href="mailto:">{t('email.open')}</a>
+        <span id="said" role="status"></span>
+      </p>
+      <ul>
+        <li>{t('email.safety')}</li>
+        <li>{t('email.keep')}</li>
+      </ul>
+      {REPORT_URL && <p><a href={link(locale, '/report/')}>{t('report.prompt')}</a></p>}
+    </section>
+  </div>
+</Page>
+<script src="../../scripts/email-page.ts"></script>
+<style>
+  .intro { margin-block: .6rem .8rem; }
+  form { display: grid; gap: 1.1rem; align-content: start; margin-block-start: 1.25rem; }
+  section h2 { margin-block-start: 2rem; }
+  section label { margin-block-start: 1rem; }
+  textarea { field-sizing: content; min-height: 20rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-block: 1rem 1.25rem; }
+  @media (min-width: 52rem) {
+    .two { display: grid; grid-template-columns: 18rem 1fr; gap: 3.5rem; }
+    section h2 { margin-block-start: 1.25rem; }
+  }
+</style>

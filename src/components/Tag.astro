@@ -1,0 +1,8 @@
+---
+import type { Status } from '../lib/schema.ts';
+import { TONE } from '../lib/tone.ts';
+import { translator, type Locale } from '../i18n/index.ts';
+const { status, locale, ended = false, reported = false } = Astro.props as { status: Status; locale: Locale; ended?: boolean; reported?: boolean };
+const t = translator(locale);
+---
+<span class={`tag ${ended ? 'none' : reported ? 'wait' : TONE[status]}`}>{t(ended ? 'status.extended_passed' : `status.${status}`)}</span>{reported && <>{' '}<span class="soft small">{t('colleges.student')}</span></>}

@@ -1,0 +1,34 @@
+name: "Stony Brook University"
+aliases:
+  - "SUNY"
+state: "NY"
+aidPage: "https://www.stonybrook.edu/commcms/finaid/basics/application.php"
+aidEmail: "finaid@stonybrook.edu"
+phone: "631-632-6840"
+contactPage: "https://www.stonybrook.edu/commcms/finaid/Contact_Us.php"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/sbufinancialaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/sbufinancialaid"
+  - name: "X"
+    url: "https://x.com/SBUFinancialAid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Stony Brook University financial aid page"
+    url: "https://www.stonybrook.edu/commcms/finaid/basics/application.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

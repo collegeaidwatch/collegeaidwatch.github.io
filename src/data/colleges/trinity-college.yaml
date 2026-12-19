@@ -1,0 +1,33 @@
+name: "Trinity College (Connecticut)"
+aliases: []
+state: "CT"
+aidPage: "https://www.trincoll.edu/admissions/finaid/current-students/deadline-extension/"
+aidEmail: "financialaidoffice@trincoll.edu"
+phone: null
+contactPage: "https://www.trincoll.edu/admissions/finaid/contact-2-2/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/trinitycollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/TrinityCollege"
+  - name: "X"
+    url: "https://x.com/trinitycollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "We found no announcement for first-year applicants. Trinity moved the aid deadline for current students to January 31."
+sources:
+  - title: "Trinity College (Connecticut) financial aid page"
+    url: "https://www.trincoll.edu/admissions/finaid/current-students/deadline-extension/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "We found no announcement for first-year applicants. Trinity moved the aid deadline for current students to January 31."

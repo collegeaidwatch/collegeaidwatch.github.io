@@ -1,0 +1,32 @@
+name: "John Jay College of Criminal Justice"
+aliases:
+  - "CUNY"
+state: "NY"
+aidPage: "https://www.jjay.cuny.edu/admissions/tuition-financial-aid"
+aidEmail: "financialaid@jjay.cuny.edu"
+phone: "212-663-7867"
+contactPage: "https://www.jjay.cuny.edu/admissions/tuition-financial-aid/deadlines-contact-info"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/johnjaycollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/JohnJayCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "John Jay College of Criminal Justice financial aid page"
+    url: "https://www.jjay.cuny.edu/admissions/tuition-financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

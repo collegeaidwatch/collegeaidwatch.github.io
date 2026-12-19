@@ -1,0 +1,33 @@
+name: "Montclair State University"
+aliases: []
+state: "NJ"
+aidPage: "https://www.montclair.edu/admissions-aid/financial-aid"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/montclairstateu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/MontclairStateUniversity"
+  - name: "X"
+    url: "https://x.com/montclairstateu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "Montclair State does not require the CSS Profile. Submit the FAFSA."
+sources:
+  - title: "Montclair State University financial aid page"
+    url: "https://www.montclair.edu/admissions-aid/financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Montclair State does not require the CSS Profile. Submit the FAFSA."

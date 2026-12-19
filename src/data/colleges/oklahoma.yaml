@@ -1,0 +1,17 @@
+name: "University of Oklahoma"
+aliases:
+  - "OU"
+state: "OK"
+aidPage: "https://www.ou.edu/admissions/affordability/financial-aid"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/go2ou"
+  - name: "Facebook"
+    url: "https://facebook.com/go2ou"
+  - name: "X"
+    url: "https://x.com/go2ou"
+contactChecked: "2026-12-19"
+status: "unchecked"

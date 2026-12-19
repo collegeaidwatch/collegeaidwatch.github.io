@@ -1,0 +1,27 @@
+name: "Baylor University"
+aliases: []
+state: "TX"
+aidPage: "https://onestop.web.baylor.edu/apply-aid/incoming-freshmantransfer/incoming-freshmantransfer"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "Baylor no longer requires the CSS Profile for students entering in fall 2027."
+sources:
+  - title: "Baylor University financial aid page"
+    url: "https://onestop.web.baylor.edu/apply-aid/incoming-freshmantransfer/incoming-freshmantransfer"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: "International students starting in fall 2027 use the Baylor International Financial Aid Application."
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Baylor no longer requires the CSS Profile for students entering in fall 2027."

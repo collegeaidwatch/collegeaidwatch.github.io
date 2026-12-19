@@ -1,0 +1,32 @@
+name: "University of South Carolina"
+aliases:
+  - "USC Columbia"
+state: "SC"
+aidPage: "https://www.sc.edu/about/offices_and_divisions/financial_aid/fafsa/index.php"
+aidEmail: "uscfaid@sc.edu"
+phone: "803-777-8134"
+contactPage: "https://www.sc.edu/about/offices_and_divisions/financial_aid/forms_and_resources/contact/index.php"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/uofsc"
+  - name: "Facebook"
+    url: "https://www.facebook.com/USCFAID"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of South Carolina financial aid page"
+    url: "https://www.sc.edu/about/offices_and_divisions/financial_aid/fafsa/index.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

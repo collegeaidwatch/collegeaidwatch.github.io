@@ -1,0 +1,26 @@
+name: "Dartmouth College"
+aliases: []
+state: "NH"
+aidPage: "https://financialaid.dartmouth.edu/"
+aidEmail: "financial.aid@dartmouth.edu"
+phone: "603-646-2451"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Dartmouth says the outage will not change how much aid admitted Early Decision students receive. Some aid offers may arrive later."
+sources: []
+verification:
+  type: "email"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Dartmouth says the outage will not change how much aid admitted Early Decision students receive. Some aid offers may arrive later."

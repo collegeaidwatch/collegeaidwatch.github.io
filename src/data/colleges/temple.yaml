@@ -1,0 +1,33 @@
+name: "Temple University"
+aliases: []
+state: "PA"
+aidPage: "https://admissions.temple.edu/apply/first-year-students"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/admissionstu"
+  - name: "X"
+    url: "https://x.com/admissionstu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/templeu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Temple University financial aid page"
+    url: "https://admissions.temple.edu/apply/first-year-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,45 @@
+name: "Franklin & Marshall College"
+aliases:
+  - "F&M"
+state: "PA"
+aidPage: "https://www.fandm.edu/financial-aid/apply.html"
+aidEmail: "financialaid@fandm.edu"
+phone: "717-358-3991"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/fandmcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/fandm"
+  - name: "X"
+    url: "https://www.x.com/fandmcollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Franklin & Marshall will be flexible with aid deadlines for Early Decision II and Regular Decision while the outage continues."
+sources:
+  - title: "Franklin & Marshall College financial aid page"
+    url: "https://www.fandm.edu/financial-aid/apply.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Franklin & Marshall will be flexible with aid deadlines for Early Decision II and Regular Decision while the outage continues."

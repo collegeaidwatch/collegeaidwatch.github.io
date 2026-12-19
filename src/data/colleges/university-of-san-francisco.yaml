@@ -1,0 +1,31 @@
+name: "University of San Francisco"
+aliases: []
+state: "CA"
+aidPage: "https://www.usfca.edu/financial-aid/undergraduate"
+aidEmail: "financialaid@usfca.edu"
+phone: "415-422-3387"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/usfca"
+  - name: "Facebook"
+    url: "https://www.facebook.com/University.of.San.Francisco"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The University of San Francisco asks for the FAFSA. Only eligible undocumented students outside California are asked for the CSS Profile."
+sources:
+  - title: "University of San Francisco financial aid page"
+    url: "https://www.usfca.edu/financial-aid/undergraduate"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The University of San Francisco asks for the FAFSA. Only eligible undocumented students outside California are asked for the CSS Profile."

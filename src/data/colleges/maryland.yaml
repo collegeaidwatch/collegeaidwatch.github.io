@@ -1,0 +1,32 @@
+name: "University of Maryland, College Park"
+aliases:
+  - "UMD"
+state: "MD"
+aidPage: "https://financialaid.umd.edu/financial-aid-process"
+aidEmail: "umdfinaid@umd.edu"
+phone: "301-314-8377"
+contactPage: "https://financialaid.umd.edu/contact-us"
+social:
+  - name: "Facebook"
+    url: "https://www.facebook.com/umdfinaid"
+  - name: "X"
+    url: "https://x.com/umdfinaid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Maryland, College Park financial aid page"
+    url: "https://financialaid.umd.edu/financial-aid-process"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

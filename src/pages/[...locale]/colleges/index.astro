@@ -1,0 +1,109 @@
+---
+import Page from '../../../layouts/Page.astro';
+import Tag from '../../../components/Tag.astro';
+import { extensionPassed } from '../../../lib/answer.ts';
+import NextDeadline from '../../../components/NextDeadline.astro';
+import { localToday } from '../../../lib/tracker.ts';
+import { getColleges, outage, toRow } from '../../../lib/data.ts';
+import { ROUNDS, STATUSES } from '../../../lib/schema.ts';
+import { LOCALES, formatDate, link, localePaths, toLocale, translator } from '../../../i18n/index.ts';
+
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const colleges = await getColleges();
+const used = STATUSES.filter((s) => colleges.some((c) => c.status === s));
+const words = {
+  count: t('colleges.count'), today: t('deadline.today'), tomorrow: t('deadline.tomorrow'), days: t('deadline.days'),
+  before: t('deadline.before'), us: t('short.us'), international: t('short.international'), dates: LOCALES[locale].dates, reopen: outage.state === 'offline' ? outage.reopenExpected : null,
+};
+---
+<Page locale={locale} path="/colleges/" title={t('colleges.title')} description={t('colleges.description')}>
+  <div class="text">
+    <h1>{t('colleges.title')}</h1>
+    <p class="intro">{t('colleges.intro')}</p>
+  </div>
+
+  <form id="filters" class="needs-js">
+    <label for="q">{t('search.label')}</label>
+    <input id="q" name="q" type="search" autocomplete="off" />
+    <details>
+      <summary>{t('filter.title')}</summary>
+      <div class="fields">
+        <div><label for="status">{t('filter.status')}</label>
+          <select id="status" name="status"><option value="">{t('filter.any')}</option>{used.map((s) => <option value={s}>{t(`status.${s}`)}</option>)}</select></div>
+        <div><label for="round">{t('filter.round')}</label>
+          <select id="round" name="round"><option value="">{t('filter.any')}</option>{ROUNDS.map((r) => <option value={r}>{t(`round.${r}`)}</option>)}</select></div>
+        <div><label for="sort">{t('filter.sort')}</label>
+          <select id="sort" name="sort"><option value="">{t('filter.sortName')}</option><option value="deadline">{t('filter.sortDeadline')}</option><option value="updated">{t('filter.sortUpdated')}</option></select></div>
+        <div class="checks">
+          <label class="check"><input type="checkbox" name="soon" value="1" />{t('filter.soon')}</label>
+          <label class="check"><input type="checkbox" name="intl" value="1" />{t('filter.international')}</label>
+        </div>
+      </div>
+    </details>
+    <p class="result"><output id="count"></output> <button type="reset" id="clear" hidden>{t('filter.clear')}</button></p>
+  </form>
+
+  <table role="table">
+    <thead role="rowgroup">
+      <tr role="row">{(['name', 'status', 'deadline', 'checked'] as const).map((c) => <th role="columnheader" scope="col">{t(`colleges.${c}`)}</th>)}</tr>
+    </thead>
+    <tbody role="rowgroup" id="rows" data-words={JSON.stringify(words)}>
+      {colleges.map((c) => <tr role="row" data-row={JSON.stringify(toRow(c))}>
+        <td role="cell" class="college"><a href={link(locale, `/colleges/${c.slug}/`)}><bdi>{c.name}</bdi></a></td>
+        <td role="cell" class="policy"><Tag status={c.status} locale={locale} ended={extensionPassed(c, localToday())} reported={c.verification?.type === 'student'} /></td>
+        <td role="cell" class="deadline"><NextDeadline deadlines={c.deadlines} locale={locale} /></td>
+        <td role="cell" class="checked">{c.verification && <time datetime={c.verification.date}>{formatDate(locale, c.verification.date, 'short')}</time>}</td>
+      </tr>)}
+    </tbody>
+  </table>
+  <p id="empty" class="text" hidden>{t('colleges.empty')}</p>
+  <div class="text soft small key">
+    <p>{t('colleges.key')}</p>
+    {words.reopen && <p>{t('colleges.keyBefore', { date: formatDate(locale, words.reopen) })}</p>}
+  </div>
+</Page>
+<script src="../../../scripts/tracker-page.ts"></script>
+<style>
+  .intro { margin-block: .5rem 1.25rem; }
+  #filters > input { max-width: 34rem; }
+  summary { cursor: pointer; padding-block: .75rem; color: var(--accent); font-weight: 600; width: fit-content; }
+  .fields { display: grid; gap: 1rem; padding-block: .25rem 1rem; }
+  .result { display: flex; align-items: baseline; gap: 1rem; margin-block: .25rem .5rem; color: var(--soft); }
+  #clear { background: none; border: 0; padding: .4rem 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table, tbody { display: block; }
+  tbody { border-block-start: 1px solid var(--line); }
+  tbody tr { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem 1rem; padding-block: .6rem; border-block-end: 1px solid var(--line); }
+  td { padding: 0; }
+  .college a { font-weight: 600; text-decoration: none; line-height: 1.35; }
+  .college a::after { content: ''; position: absolute; inset: 0; }
+  .college { grid-column: 1; grid-row: 1; }
+  .policy { grid-column: 1; grid-row: 2; }
+  .deadline { grid-column: 2; grid-row: 1 / span 2; text-align: end; line-height: 1.35; }
+  .deadline :global(span) { display: block; }
+  .deadline :global(.when) { white-space: nowrap; }
+  .deadline :global(.left) { color: var(--soft); font-size: .9375rem; }
+  .checked { display: none; }
+  .key { margin-block-start: 1.25rem; }
+  .key p { margin-block-end: .4rem; }
+  tbody tr:hover { background: var(--shade); }
+  tbody tr:hover a { text-decoration: underline; }
+  @media (min-width: 46rem) {
+    .fields { grid-template-columns: repeat(3, 1fr); }
+    .checks { grid-column: 1 / -1; display: flex; gap: 2rem; }
+    thead { position: static; width: auto; height: auto; clip-path: none; display: table-header-group; }
+    table { display: table; }
+    tbody { display: table-row-group; }
+    tbody tr, thead tr { display: table-row; }
+    th { text-align: start; white-space: nowrap; font-size: .9375rem; padding: .4rem 1rem .4rem 0; padding-inline: 0 1rem; border-block-end: 2px solid var(--ink); }
+    td { padding-block: .55rem; padding-inline: 0 1rem; vertical-align: top; border-block-end: 1px solid var(--line); }
+    .deadline { text-align: start; line-height: inherit; }
+    .deadline :global(span) { display: inline; }
+    .deadline :global(.left + .left::before) { content: '· '; }
+    .deadline :global(.left) { margin-inline-start: .35rem; }
+    .checked { display: table-cell; color: var(--soft); white-space: nowrap; }
+  }
+</style>

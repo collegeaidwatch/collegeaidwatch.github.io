@@ -1,0 +1,28 @@
+name: "University of Pittsburgh"
+aliases:
+  - "Pitt"
+state: "PA"
+aidPage: "https://financialaid.pitt.edu/applying-for-aid/"
+aidEmail: "finaid@pitt.edu"
+phone: "412-624-7488"
+contactPage: "https://financialaid.pitt.edu/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Pittsburgh financial aid page"
+    url: "https://financialaid.pitt.edu/applying-for-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

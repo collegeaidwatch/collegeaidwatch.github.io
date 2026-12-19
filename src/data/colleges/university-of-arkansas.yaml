@@ -1,0 +1,33 @@
+name: "University of Arkansas"
+aliases: []
+state: "AR"
+aidPage: "https://finaid.uark.edu/financial_aid_information/aid-timeline.php"
+aidEmail: "finaid@uark.edu"
+phone: "479-575-3806"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/uarkansas"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UofArkansas"
+  - name: "X"
+    url: "https://x.com/uarkansas"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Arkansas financial aid page"
+    url: "https://finaid.uark.edu/financial_aid_information/aid-timeline.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

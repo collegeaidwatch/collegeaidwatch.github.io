@@ -1,0 +1,34 @@
+name: "Carnegie Mellon University"
+aliases:
+  - "CMU"
+state: "PA"
+aidPage: "https://www.cmu.edu/sfs/financial-aid/prospective-student/index.html"
+aidEmail: "thehub@andrew.cmu.edu"
+phone: null
+contactPage: "https://www.cmu.edu/sfs/contact/index.html"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Carnegie Mellon says the outage and any delays will not affect your eligibility for aid."
+sources:
+  - title: "Carnegie Mellon University financial aid page"
+    url: "https://www.cmu.edu/sfs/financial-aid/prospective-student/index.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Carnegie Mellon says the outage and any delays will not affect your eligibility for aid."

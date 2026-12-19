@@ -1,0 +1,37 @@
+name: "University of Notre Dame"
+aliases: []
+state: "IN"
+aidPage: "https://financialaid.nd.edu/apply-or-renew/first-year-applicants/"
+aidEmail: "finaid@nd.edu"
+phone: "574-631-6436"
+contactPage: "https://financialaid.nd.edu/contact/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/notredame"
+  - name: "Facebook"
+    url: "https://www.facebook.com/notredame"
+  - name: "X"
+    url: "https://x.com/NotreDame"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "REA"
+    date: "2026-11-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

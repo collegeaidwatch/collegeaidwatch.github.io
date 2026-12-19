@@ -1,0 +1,33 @@
+name: "California State University, Chico"
+aliases:
+  - "Chico State"
+  - "Cal State"
+state: "CA"
+aidPage: "https://www.csuchico.edu/cost-aid/aid-steps.shtml"
+aidEmail: "finaid@csuchico.edu"
+phone: "530-898-6451"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/chicostatefinaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/CaliforniaStateUniversityChico"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State University, Chico financial aid page"
+    url: "https://www.csuchico.edu/cost-aid/aid-steps.shtml"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,35 @@
+name: "California State University, Long Beach"
+aliases:
+  - "CSULB"
+  - "Cal State"
+state: "CA"
+aidPage: "https://www.csulb.edu/financial-aid-and-scholarships/how-to-apply-for-aid"
+aidEmail: null
+phone: null
+contactPage: "https://www.csulb.edu/financial-aid-and-scholarships/contact-financial-aid-and-scholarships"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/csulongbeach"
+  - name: "Facebook"
+    url: "https://www.facebook.com/csulb"
+  - name: "X"
+    url: "https://x.com/csulb"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State University, Long Beach financial aid page"
+    url: "https://www.csulb.edu/financial-aid-and-scholarships/how-to-apply-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

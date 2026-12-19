@@ -1,0 +1,9 @@
+name: Example Glenn University
+state: PA
+aidPage: https://aid.example.edu/glenn
+status: unchanged
+summary: Glenn says its published deadlines have not changed.
+sources: [{title: Glenn update, url: https://aid.example.edu/glenn}]
+verification: {type: official, date: "2026-12-14"}
+deadlines: [{round: RD, date: "2027-01-10"}]
+history: [{date: "2026-12-14", status: unchanged}]

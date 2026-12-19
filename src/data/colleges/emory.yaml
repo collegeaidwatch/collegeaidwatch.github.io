@@ -1,0 +1,27 @@
+name: "Emory University"
+aliases: []
+state: "GA"
+aidPage: "https://studentaid.emory.edu/undergraduate/apply/new-students/index.html"
+aidEmail: "finaid@emory.edu"
+phone: "404-727-6039"
+contactPage: "https://studentaid.emory.edu/contact/index.html"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 24 to January 3"
+status: "wait"
+summary: "Emory asks applicants to complete missing requirements as soon as the services are restored."
+sources:
+  - title: "Emory University financial aid page"
+    url: "https://studentaid.emory.edu/undergraduate/apply/new-students/index.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "wait"
+    summary: "Emory asks applicants to complete missing requirements as soon as the services are restored."

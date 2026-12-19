@@ -1,0 +1,27 @@
+name: "Princeton University"
+aliases: []
+state: "NJ"
+aidPage: "https://finaid.princeton.edu/apply-aid-prospective-students"
+aidEmail: "faoffice@princeton.edu"
+phone: "609-258-3330"
+contactPage: "https://finaid.princeton.edu/contact-us"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "Princeton uses its own aid application and does not accept the CSS Profile."
+sources:
+  - title: "Princeton University financial aid page"
+    url: "https://finaid.princeton.edu/apply-aid-prospective-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Princeton uses its own aid application and does not accept the CSS Profile."

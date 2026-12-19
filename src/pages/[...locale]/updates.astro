@@ -1,0 +1,31 @@
+---
+import Page from '../../layouts/Page.astro';
+import Tag from '../../components/Tag.astro';
+import { getColleges, getUpdates, isNews } from '../../lib/data.ts';
+import { formatDate, link, localePaths, toLocale, translator } from '../../i18n/index.ts';
+
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const days = [...Map.groupBy(getUpdates(await getColleges()), (u) => u.date)];
+---
+<Page locale={locale} path="/updates/" title={t('updates.title')} description={t('updates.description')}>
+  <div class="text">
+    <h1>{t('updates.title')}</h1>
+    <p class="intro">{t('updates.intro')} <a href="/updates.xml">{t('updates.rss')}</a></p>
+    {days.length === 0 && <p>{t('updates.none')}</p>}
+    {days.map(([date, all]) => {
+      const news = all.filter((u) => isNews(u.status));
+      return <section>
+        <h2><time datetime={date}>{formatDate(locale, date)}</time></h2>
+        <ul>{news.map((u) => <li><a href={link(locale, `/colleges/${u.slug}/`)}><bdi>{u.name}</bdi></a> <Tag status={u.status} locale={locale} reported={u.reported} /></li>)}</ul>
+        {all.length > news.length && <p class="soft small">{t('updates.quiet', { n: all.length - news.length })}</p>}
+      </section>;
+    })}
+  </div>
+</Page>
+<style>
+  .intro { margin-block: .6rem 0; }
+  ul { list-style: none; padding: 0; margin: 0 0 .6rem; border-block-start: 1px solid var(--line); }
+  li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem 1rem; margin: 0; padding-block: .6rem; border-block-end: 1px solid var(--line); }
+</style>

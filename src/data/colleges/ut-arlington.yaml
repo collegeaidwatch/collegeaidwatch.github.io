@@ -1,0 +1,32 @@
+name: "University of Texas at Arlington"
+aliases:
+  - "UTA"
+state: "TX"
+aidPage: "https://www.uta.edu/administration/fao/apply-for-aid"
+aidEmail: "fao@uta.edu"
+phone: "817-272-3561"
+contactPage: "https://www.uta.edu/administration/fao/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/utafao"
+  - name: "Facebook"
+    url: "https://www.facebook.com/utafao"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Texas at Arlington financial aid page"
+    url: "https://www.uta.edu/administration/fao/apply-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

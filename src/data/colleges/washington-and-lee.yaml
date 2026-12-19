@@ -1,0 +1,40 @@
+name: "Washington and Lee University"
+aliases:
+  - "W&L"
+state: "VA"
+aidPage: "https://www.wlu.edu/admissions/financial-aid"
+aidEmail: "financialaid@wlu.edu"
+phone: "540-458-8717"
+contactPage: "https://www.wlu.edu/admissions/contact-us/financial-aid-staff"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/wlunews"
+  - name: "Facebook"
+    url: "https://facebook.com/washingtonandlee"
+  - name: "X"
+    url: "https://x.com/wlunews"
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 18 to January 3"
+status: "other"
+summary: "Washington and Lee will send Early Decision II applicants instructions for meeting the January 15 deadline. It will update Regular Decision applicants if the form is still down near February 15."
+sources:
+  - title: "Washington and Lee University financial aid page"
+    url: "https://www.wlu.edu/admissions/financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "other"
+    summary: "Washington and Lee will send Early Decision II applicants instructions for meeting the January 15 deadline. It will update Regular Decision applicants if the form is still down near February 15."

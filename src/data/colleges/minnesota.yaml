@@ -1,0 +1,11 @@
+name: "University of Minnesota Twin Cities"
+aliases:
+  - "UMN"
+state: "MN"
+aidPage: "https://admissions.tc.umn.edu/cost-aid/financial-aid"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+status: "unchecked"

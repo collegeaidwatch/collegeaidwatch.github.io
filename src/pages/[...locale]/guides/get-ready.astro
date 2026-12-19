@@ -1,0 +1,51 @@
+---
+import Page from '../../../layouts/Page.astro';
+import { GROUPS, QUESTIONS } from '../../../lib/checklist.ts';
+import { localePaths, toLocale, translator } from '../../../i18n/index.ts';
+import { pageText } from '../../../i18n/pages.ts';
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const { ready: p, fill } = pageText(locale);
+---
+<Page locale={locale} path="/guides/get-ready/" title={t('ready.title')} description={t('ready.description')}>
+  <article class="text">
+    <h1>{t('ready.title')}</h1>
+    <p class="intro">{p.intro}</p>
+    <fieldset id="questions" class="needs-js no-print">
+      <legend>{p.legend}</legend>
+      {QUESTIONS.map((q) => <label class="check"><input type="checkbox" value={q} />{p.questions[q]}</label>)}
+      <p class="soft small">{p.note}</p>
+    </fieldset>
+    <h2>{p.list}</h2>
+    <div id="checklist">
+      {GROUPS.map((g) => <section data-when={g}>
+        <h3>{p.groups[g][0]}</h3>
+        <ul>{p.groups[g].slice(1).map((i) => <li><label class="check"><input type="checkbox" />{i}</label></li>)}</ul>
+      </section>)}
+    </div>
+    <p set:html={p.source} />
+    <p set:html={fill(p.keep)} />
+    <p class="needs-js"><button type="button" class="button plain" id="print">{t('my.print')}</button></p>
+  </article>
+</Page>
+<script>
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('#questions input')];
+  const show = () => {
+    const yes = new Set(boxes.filter((b) => b.checked).map((b) => b.value));
+    document.querySelectorAll<HTMLElement>('#checklist section').forEach((s) => { s.hidden = s.dataset.when !== 'core' && !yes.has(s.dataset.when!); });
+  };
+  document.querySelector('#questions')!.addEventListener('change', show);
+  document.querySelector('#print')!.addEventListener('click', () => print());
+  addEventListener('pageshow', show);
+  show();
+</script>
+<style>
+  .intro { margin-block: .6rem 1.2rem; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { font-weight: 600; padding: 0; margin-block-end: .3rem; }
+  .check { align-items: start; padding-block: .6rem; line-height: 1.45; }
+  .check input { margin-block-start: .1rem; }
+  ul { list-style: none; padding: 0; border-block-start: 1px solid var(--line); }
+  li { margin: 0; border-block-end: 1px solid var(--line); }
+</style>

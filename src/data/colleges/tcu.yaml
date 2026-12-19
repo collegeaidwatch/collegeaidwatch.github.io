@@ -1,0 +1,28 @@
+name: "Texas Christian University"
+aliases:
+  - "TCU"
+state: "TX"
+aidPage: "https://financialaid.tcu.edu/apply-for-aid/prospective-first-year-student.php"
+aidEmail: "finaid@tcu.edu"
+phone: "817-257-7858"
+contactPage: "https://financialaid.tcu.edu/contact.php"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "TCU has noted the outage but has not said how late forms will be handled. Its records include CSS Profiles submitted through November 26."
+sources:
+  - title: "Texas Christian University financial aid page"
+    url: "https://financialaid.tcu.edu/apply-for-aid/prospective-first-year-student.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "TCU has noted the outage but has not said how late forms will be handled. Its records include CSS Profiles submitted through November 26."

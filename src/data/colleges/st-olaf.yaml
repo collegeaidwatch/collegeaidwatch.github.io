@@ -1,0 +1,31 @@
+name: "St. Olaf College"
+aliases: []
+state: "MN"
+aidPage: "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid/"
+aidEmail: "finaid@stolaf.edu"
+phone: "507-786-3019"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/stolafcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/stolafcollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "St. Olaf will not penalize families still waiting to complete the CSS Profile, and will still consider them fully for aid."
+sources:
+  - title: "St. Olaf College financial aid page"
+    url: "https://wp.stolaf.edu/financialaid/how-to-apply-for-financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "St. Olaf will not penalize families still waiting to complete the CSS Profile, and will still consider them fully for aid."

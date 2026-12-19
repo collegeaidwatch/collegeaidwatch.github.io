@@ -1,0 +1,33 @@
+name: "University of Denver"
+aliases: []
+state: "CO"
+aidPage: "https://www.du.edu/admission-aid/financial-aid-scholarships/undergraduate-financial-aid/application-process"
+aidEmail: "finaid@du.edu"
+phone: "303-871-4020"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/uofdenver"
+  - name: "Facebook"
+    url: "https://www.facebook.com/uofdenver"
+  - name: "X"
+    url: "https://www.x.com/uofdenver"
+contactChecked: "2026-12-19"
+officeClosed: "Closed until January 3"
+status: "acknowledged"
+summary: "Denver says it will notify students interested in aid as soon as the CSS Profile reopens. It has not said how late forms will be handled."
+sources:
+  - title: "University of Denver financial aid page"
+    url: "https://www.du.edu/admission-aid/financial-aid-scholarships/undergraduate-financial-aid/application-process"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Denver says it will notify students interested in aid as soon as the CSS Profile reopens. It has not said how late forms will be handled."

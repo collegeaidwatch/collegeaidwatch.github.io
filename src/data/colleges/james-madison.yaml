@@ -1,0 +1,15 @@
+name: "James Madison University"
+state: "VA"
+aidPage: "https://www.jmu.edu/admissions/apply/scholarships/index.shtml"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/jmuadmissions"
+  - name: "Facebook"
+    url: "https://www.facebook.com/jamesmadisonuniversity"
+  - name: "X"
+    url: "https://www.x.com/JMU"
+contactChecked: "2026-12-19"
+status: "unchecked"

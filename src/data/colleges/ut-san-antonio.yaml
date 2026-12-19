@@ -1,0 +1,32 @@
+name: "University of Texas at San Antonio"
+aliases:
+  - "UTSA"
+state: "TX"
+aidPage: "https://onestop.utsa.edu/financialaid/apply/fafsa/"
+aidEmail: null
+phone: null
+contactPage: "https://onestop.utsa.edu/contact/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/utsaonestop"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UTSAOneStop"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Texas at San Antonio financial aid page"
+    url: "https://onestop.utsa.edu/financialaid/apply/fafsa/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

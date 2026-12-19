@@ -1,0 +1,29 @@
+name: "California State University, Fullerton"
+aliases:
+  - "CSUF"
+  - "Cal State"
+state: "CA"
+aidPage: "https://www.fullerton.edu/financialaid/understanding-aid/applying-for-aid/index.html"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State University, Fullerton financial aid page"
+    url: "https://www.fullerton.edu/financialaid/understanding-aid/applying-for-aid/index.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

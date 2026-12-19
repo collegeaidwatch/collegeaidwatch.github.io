@@ -1,0 +1,29 @@
+name: "University of California, Irvine"
+aliases:
+  - "UCI"
+  - "UC Irvine"
+state: "CA"
+aidPage: "https://www.ofas.uci.edu/paying-for-uci/applying-for-aid/FAFSA/index.php"
+aidEmail: "finaid@uci.edu"
+phone: "949-824-8262"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of California, Irvine financial aid page"
+    url: "https://www.ofas.uci.edu/paying-for-uci/applying-for-aid/FAFSA/index.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

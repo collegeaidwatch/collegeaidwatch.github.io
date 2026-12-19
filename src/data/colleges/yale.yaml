@@ -1,0 +1,29 @@
+name: "Yale University"
+aliases: []
+state: "CT"
+aidPage: "https://finaid.yale.edu/"
+aidEmail: null
+phone: null
+contactPage: "https://finaid.yale.edu/contactus"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/yalecollegefinaid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Yale says aid applicants will not be penalized for delays caused by the outage."
+sources:
+  - title: "Yale University financial aid page"
+    url: "https://finaid.yale.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Yale says aid applicants will not be penalized for delays caused by the outage."

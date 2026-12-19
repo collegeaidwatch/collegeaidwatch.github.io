@@ -1,0 +1,19 @@
+name: Example University of Birchwood at Northern Lakes
+aliases: [UBNL]
+state: NY
+aidPage: https://aid.example.edu/birch
+aidEmail: aid@birch.example.edu
+phone: 555-555-0142
+contactPage: https://aid.example.edu/birch/contact
+social: [{name: Instagram, url: "https://www.instagram.com/example"}, {name: Facebook, url: "https://www.facebook.com/example"}]
+contactChecked: "2026-12-17"
+officeClosed: Closed December 24 to January 3
+status: extended
+summary: Birchwood moved its deadline to January 22 for Early Decision II applicants.
+sources: [{title: Birchwood financial aid deadlines, url: https://aid.example.edu/birch}]
+verification: {type: official, date: "2026-12-17"}
+rounds: [ED2]
+newDeadline: "2027-01-22"
+internationalNote: International applicants may use a different form.
+deadlines: [{round: ED2, date: "2027-01-22"}, {round: RD, date: "2027-02-15", for: us}, {round: RD, date: "2027-01-02", for: international}]
+history: [{date: "2026-12-17", status: extended, summary: Deadline moved to January 22.}, {date: "2026-12-05", status: no_statement}]

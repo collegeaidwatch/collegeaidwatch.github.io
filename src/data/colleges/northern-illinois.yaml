@@ -1,0 +1,33 @@
+name: "Northern Illinois University"
+aliases: []
+state: "IL"
+aidPage: "https://www.niu.edu/financial-aid/"
+aidEmail: "finaid@niu.edu"
+phone: "815-753-1395"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/northern_illinois_university"
+  - name: "Facebook"
+    url: "https://www.facebook.com/NorthernIllUniv"
+  - name: "X"
+    url: "https://x.com/NIUlive"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Northern Illinois University financial aid page"
+    url: "https://www.niu.edu/financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

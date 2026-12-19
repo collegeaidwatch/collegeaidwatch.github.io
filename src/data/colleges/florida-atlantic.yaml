@@ -1,0 +1,33 @@
+name: "Florida Atlantic University"
+aliases: []
+state: "FL"
+aidPage: "https://www.fau.edu/financial-aid/"
+aidEmail: null
+phone: null
+contactPage: "https://www.fau.edu/financial-aid/contact/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/FloridaAtlantic"
+  - name: "Facebook"
+    url: "https://www.facebook.com/FloridaAtlantic"
+  - name: "X"
+    url: "https://x.com/FloridaAtlantic"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Florida Atlantic University financial aid page"
+    url: "https://www.fau.edu/financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

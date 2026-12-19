@@ -1,0 +1,31 @@
+name: "Ohio University"
+aliases: []
+state: "OH"
+aidPage: "https://www.ohio.edu/admissions/tuition/scholarships-financial-aid"
+aidEmail: "financial.aid@ohio.edu"
+phone: "740-593-4141"
+contactPage: "https://www.ohio.edu/financial-aid/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/ohio.university"
+  - name: "Facebook"
+    url: "https://www.facebook.com/OhioUniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Ohio University financial aid page"
+    url: "https://www.ohio.edu/admissions/tuition/scholarships-financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

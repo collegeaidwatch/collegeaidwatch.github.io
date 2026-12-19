@@ -1,0 +1,46 @@
+name: "Wake Forest University"
+aliases:
+  - "WFU"
+state: "NC"
+aidPage: "https://financialaid.wfu.edu/applying-for-aid/first-year/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.wfu.edu/contact-us/office-info/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/wfuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/wfuniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Wake Forest moved its Early Decision II and Regular Decision aid deadline to January 15, and will not penalize delays."
+sources:
+  - title: "Wake Forest University financial aid page"
+    url: "https://financialaid.wfu.edu/applying-for-aid/first-year/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-12-01"
+    for: "all"
+  - round: "EA"
+    date: "2026-12-01"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Wake Forest moved its Early Decision II and Regular Decision aid deadline to January 15, and will not penalize delays."

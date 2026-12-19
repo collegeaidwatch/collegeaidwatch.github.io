@@ -1,0 +1,33 @@
+name: "Southern Utah University"
+aliases: []
+state: "UT"
+aidPage: "https://www.suu.edu/finaid/financialaid.html"
+aidEmail: "finaid@suu.edu"
+phone: "435-586-7735"
+contactPage: "https://www.suu.edu/finaid/contact.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/suufinancial"
+  - name: "Facebook"
+    url: "https://www.facebook.com/SUUFinancial"
+  - name: "X"
+    url: "https://x.com/suufinancial"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Southern Utah University financial aid page"
+    url: "https://www.suu.edu/finaid/financialaid.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

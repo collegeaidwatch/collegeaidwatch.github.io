@@ -1,0 +1,29 @@
+name: "Haverford College"
+aliases: []
+state: "PA"
+aidPage: "https://www.haverford.edu/financial-aid"
+aidEmail: "finaid@haverford.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Haverford moved its CSS Profile and document deadline to January 15, 2027, and will extend it again if needed. It says the outage will not affect admission or aid. The FAFSA is still due January 5 for Early Decision II and January 10 for Regular Decision."
+sources:
+  - title: "Haverford College statement"
+    url: "https://www.haverford.edu/admission/tuition-and-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Haverford moved its CSS Profile and document deadline to January 15, 2027, and will extend it again if needed. It says the outage will not affect admission or aid. The FAFSA is still due January 5 for Early Decision II and January 10 for Regular Decision."

@@ -1,0 +1,43 @@
+name: "Tufts University"
+aliases: []
+state: "MA"
+aidPage: "https://students.tufts.edu/financial-services/undergrad-aid/prospectiveadmitted-students/apply-aid-prospective-undergraduate-students"
+aidEmail: "studentservices@tufts.edu"
+phone: "617-627-2000"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/tuftsstudentlife"
+  - name: "Facebook"
+    url: "https://www.facebook.com/tuftsstudentlife"
+  - name: "X"
+    url: "https://x.com/TuftsStdntLife"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Tufts will accept late IDOC documents for Early Decision I without penalty. Submit anything missing once the systems are back."
+sources:
+  - title: "Tufts University financial aid page"
+    url: "https://students.tufts.edu/financial-services/undergrad-aid/prospectiveadmitted-students/apply-aid-prospective-undergraduate-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-16"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Tufts will accept late IDOC documents for Early Decision I without penalty. Submit anything missing once the systems are back."

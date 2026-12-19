@@ -1,0 +1,33 @@
+name: "Mississippi State University"
+aliases: []
+state: "MS"
+aidPage: "https://www.sfa.msstate.edu/fafsa-application-guide"
+aidEmail: "financialaid@msstate.edu"
+phone: "662-325-2450"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/msstate_sfa"
+  - name: "Facebook"
+    url: "https://www.facebook.com/msstatesfa"
+  - name: "X"
+    url: "https://www.x.com/msstate"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Mississippi State University financial aid page"
+    url: "https://www.sfa.msstate.edu/fafsa-application-guide"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

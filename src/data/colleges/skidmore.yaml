@@ -1,0 +1,27 @@
+name: "Skidmore College"
+aliases: []
+state: "NY"
+aidPage: "https://www.skidmore.edu/financialaid/"
+aidEmail: "finaid@skidmore.edu"
+phone: "518-580-5750"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 19 to January 3"
+status: "no_penalty"
+summary: "Skidmore says it will not penalize students for delays caused by the outage. If you need more time, it asks you to contact the aid office."
+sources:
+  - title: "Skidmore College statement"
+    url: "https://www.skidmore.edu/admissions/aid/index.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Skidmore says it will not penalize students for delays caused by the outage. If you need more time, it asks you to contact the aid office."

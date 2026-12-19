@@ -1,0 +1,41 @@
+---
+import Page from '../../../layouts/Page.astro';
+import Tag from '../../../components/Tag.astro';
+import { getColleges } from '../../../lib/data.ts';
+import { link, localePaths, toLocale, translator } from '../../../i18n/index.ts';
+import { pageText } from '../../../i18n/pages.ts';
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const { intl: p, fill } = pageText(locale);
+const said = (await getColleges()).filter((c) => c.internationalNote || c.international !== 'not_stated');
+---
+<Page locale={locale} path="/guides/international/" title={t('intl.title')} description={t('help.intl')}>
+  <article class="text">
+    <h1>{t('intl.title')}</h1>
+    <p class="intro">{p.intro}</p>
+
+    <h2>{p.todo}</h2>
+    <ol>{p.steps.map((s) => <li set:html={s} />)}</ol>
+    <p><a class="button" href={link(locale, '/email/')}>{p.write}</a></p>
+    <p>{p.choose}</p>
+
+    <h2>{p.mention}</h2>
+    {said.length === 0 ? <p>{p.none}</p> : <ul class="list">
+      {said.map((c) => <li>
+        <a href={link(locale, `/colleges/${c.slug}/`)}><bdi>{c.name}</bdi></a> <Tag status={c.status} locale={locale} reported={c.verification?.type === 'student'} />
+        {c.internationalNote ? <p lang="en" dir="ltr">{c.internationalNote}</p> : <p>{t(c.international === 'included' ? 'college.intlIncluded' : 'college.intlExcluded')}</p>}
+      </li>)}
+    </ul>}
+
+    <h2>{p.helpTitle}</h2>
+    <p set:html={p.help} />
+    <p set:html={fill(p.scam)} />
+  </article>
+</Page>
+<style>
+  .intro { margin-block: .6rem 0; }
+  .list { list-style: none; padding: 0; border-block-start: 1px solid var(--line); }
+  .list li { margin: 0; padding-block: .7rem; border-block-end: 1px solid var(--line); }
+  .list p { margin-block: .3rem 0; }
+</style>
