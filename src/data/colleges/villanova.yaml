@@ -1,0 +1,45 @@
+name: "Villanova University"
+aliases: []
+state: "PA"
+aidPage: "https://www.villanova.edu/university/office-of-financial-assistance.html"
+aidEmail: "finaid@villanova.edu"
+phone: null
+contactPage: "https://www.villanova.edu/university/office-of-financial-assistance/contact-us.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/villanovau"
+  - name: "Facebook"
+    url: "https://www.facebook.com/VillanovaU"
+  - name: "X"
+    url: "https://www.x.com/VillanovaU"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Villanova says applicants will not be penalized for delays caused by the outage."
+sources:
+  - title: "Villanova University financial aid page"
+    url: "https://www.villanova.edu/university/office-of-financial-assistance.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-01"
+    for: "all"
+  - round: "EA"
+    date: "2026-11-01"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Villanova says applicants will not be penalized for delays caused by the outage."

@@ -1,0 +1,35 @@
+name: "California State Polytechnic University, Pomona"
+aliases:
+  - "Cal Poly Pomona"
+  - "CPP"
+state: "CA"
+aidPage: "https://www.cpp.edu/financial-aid/credentials/prospective/index.shtml"
+aidEmail: "finaid@cpp.edu"
+phone: "909-869-3700"
+contactPage: "https://www.cpp.edu/financial-aid/resources/contact.shtml"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/calpolypomona"
+  - name: "Facebook"
+    url: "https://www.facebook.com/calpolypomona"
+  - name: "X"
+    url: "https://x.com/calpolypomona"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State Polytechnic University, Pomona financial aid page"
+    url: "https://www.cpp.edu/financial-aid/credentials/prospective/index.shtml"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

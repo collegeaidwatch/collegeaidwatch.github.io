@@ -1,0 +1,42 @@
+---
+import { getCollection, render } from 'astro:content';
+import Page from '../../../layouts/Page.astro';
+import { CONTACT_EMAIL, COUNTER_URL, REPORT_URL, REPO_URL } from '../../../config.ts';
+import { active, formatDate, toLocale, translator } from '../../../i18n/index.ts';
+
+export async function getStaticPaths() {
+  const all = await getCollection('guides');
+  const english = all.filter((g) => g.id.startsWith('en/'));
+  return active.flatMap((l) => english.map((g) => {
+    const guide = g.id.slice(3);
+    const own = all.find((x) => x.id === `${l}/${guide}`);
+    return { params: { locale: l === 'en' ? undefined : l, guide }, props: { entry: own ?? g, translated: !!own } };
+  }));
+}
+const { entry, translated } = Astro.props;
+const { guide } = Astro.params;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const { Content } = await render(entry);
+const { title, description, updated } = entry.data;
+---
+<Page locale={locale} path={`/guides/${guide}/`} title={title} description={description}>
+  <article class="text guide" lang={translated ? undefined : 'en'} dir={translated ? undefined : 'ltr'}>
+    <h1>{title}</h1>
+    <Content />
+    {guide === 'about' && <>
+      {REPORT_URL && <><h3>{t('about.reportTitle')}</h3><p>{t('about.report')}</p></>}
+      <h3>{t('about.countingTitle')}</h3>
+      <p>{COUNTER_URL ? t('about.counting') : t('about.noCounting')}</p>
+      {(CONTACT_EMAIL || REPO_URL) && <p>
+        {CONTACT_EMAIL && <a href={`mailto:${CONTACT_EMAIL}`}>{t('footer.contact')}</a>}{CONTACT_EMAIL && REPO_URL && ' · '}
+        {REPO_URL && <a href={REPO_URL}>{t('footer.source')}</a>}
+      </p>}
+    </>}
+    <p class="soft small">{t('guide.updated', { date: formatDate(locale, updated) })}</p>
+  </article>
+</Page>
+<style>
+  h1 { margin-block-end: 1rem; }
+  .guide > p:last-child { margin-block-start: 2rem; }
+</style>

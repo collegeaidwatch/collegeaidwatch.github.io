@@ -1,0 +1,31 @@
+name: "Pace University"
+aliases: []
+state: "NY"
+aidPage: "https://www.pace.edu/financial-aid/apply-financial-aid/how-to-apply"
+aidEmail: "financialaid@pace.edu"
+phone: "877-672-1830"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/paceuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/paceuniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Pace University financial aid page"
+    url: "https://www.pace.edu/financial-aid/apply-financial-aid/how-to-apply"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

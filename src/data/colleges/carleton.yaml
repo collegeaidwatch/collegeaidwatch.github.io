@@ -1,0 +1,31 @@
+name: "Carleton College"
+aliases: []
+state: "MN"
+aidPage: "https://www.carleton.edu/financial-aid/apply-for-aid/new-students/"
+aidEmail: "financialaid@carleton.edu"
+phone: "507-222-4138"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Carleton says the delay will not affect admission or aid eligibility. Early Decision I applicants should complete the CSS Profile when it is available."
+sources:
+  - title: "Carleton College financial aid page"
+    url: "https://www.carleton.edu/financial-aid/apply-for-aid/new-students/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Carleton says the delay will not affect admission or aid eligibility. Early Decision I applicants should complete the CSS Profile when it is available."

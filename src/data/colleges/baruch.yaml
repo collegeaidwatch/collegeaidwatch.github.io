@@ -1,0 +1,28 @@
+name: "Baruch College"
+aliases:
+  - "CUNY"
+state: "NY"
+aidPage: "https://enrollmentmanagement.baruch.cuny.edu/financial-aid-services/"
+aidEmail: null
+phone: "646-312-1360"
+contactPage: "https://enrollmentmanagement.baruch.cuny.edu/financial-aid-services/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Baruch College financial aid page"
+    url: "https://enrollmentmanagement.baruch.cuny.edu/financial-aid-services/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

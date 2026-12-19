@@ -1,0 +1,28 @@
+name: "Arizona State University"
+aliases:
+  - "ASU"
+state: "AZ"
+aidPage: "https://tuition.asu.edu/financial-aid/fafsa"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "Students who can submit the FAFSA should not send Arizona State a CSS Profile. It is only for some students who cannot use the FAFSA."
+sources:
+  - title: "Arizona State University financial aid page"
+    url: "https://tuition.asu.edu/financial-aid/fafsa"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Students who can submit the FAFSA should not send Arizona State a CSS Profile. It is only for some students who cannot use the FAFSA."

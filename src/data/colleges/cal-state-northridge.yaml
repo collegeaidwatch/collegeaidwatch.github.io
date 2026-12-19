@@ -1,0 +1,35 @@
+name: "California State University, Northridge"
+aliases:
+  - "CSUN"
+  - "Cal State"
+state: "CA"
+aidPage: "https://www.csun.edu/admissions-financial-aid/cost-financial-aid"
+aidEmail: "financial.aid@csun.edu"
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/csun_edu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/calstatenorthridge"
+  - name: "X"
+    url: "https://x.com/csunorthridge"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State University, Northridge financial aid page"
+    url: "https://www.csun.edu/admissions-financial-aid/cost-financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,33 @@
+name: "Virginia Tech"
+aliases:
+  - "VT"
+  - "Virginia Polytechnic Institute"
+state: "VA"
+aidPage: "https://finaid.vt.edu/prospectiveundergradhokies.html"
+aidEmail: "finaid@vt.edu"
+phone: "540-231-5179"
+contactPage: "https://finaid.vt.edu/prospectiveundergradhokies/contactus.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/vtfinancialaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/VTFinancialAid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Virginia Tech financial aid page"
+    url: "https://finaid.vt.edu/prospectiveundergradhokies.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

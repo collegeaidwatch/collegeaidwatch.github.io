@@ -1,0 +1,59 @@
+{
+  "ready": {
+    "intro": "Collect your documents now, so you can fill in the form quickly when it returns.",
+    "legend": "Tick each question where your answer is yes",
+    "note": "Your answers change the list below. They are not saved or sent.",
+    "list": "Your list",
+    "source": "The first group follows College Board's <a href=\"https://cssprofile.collegeboard.org/help-center/what-documents-do-i-need-complete-css-profile\">own list of documents</a>. The other groups are things colleges may ask for. Each college decides, so check its website.",
+    "keep": "<strong>Keep these documents at home for now.</strong> Send them only through the official form or a college's own portal. <a href=\"{base}/guides/avoid-scams/\">How to spot a scam</a>",
+    "questions": {
+      "apart": "Are your parents divorced, separated, or never married to each other?",
+      "business": "Does a parent own a business or a farm?",
+      "abroad": "Does your family earn money or pay taxes outside the US?",
+      "siblings": "Will a brother or sister be in college next year?",
+      "independent": "Do you support yourself, or have you been in foster care or without parents?",
+      "changed": "Has your family’s income dropped, or have you had large medical bills?"
+    },
+    "groups": {
+      "core": ["Everyone", "Your most recently completed federal tax return with all schedules, if you filed one", "Your parents’ most recently completed federal tax return with all schedules, in most cases", "W-2 forms and other records of income from this year", "Records of untaxed income and benefits", "Bank statements", "Records of savings, investments, property and other assets", "A list of your colleges and their aid deadlines"],
+      "apart": ["Parents who live apart", "Ask each college whether it needs information from both parents", "Contact details for your other parent, who may have to fill in their own form", "If you have no contact with that parent, ask each college how to request a waiver. Do this early", "Records of child support paid or received"],
+      "business": ["Business or farm", "Business or farm tax forms", "A recent estimate of what the business or farm is worth and what it owes", "Ask each college whether it wants an extra form for the business or farm"],
+      "abroad": ["Income outside the US", "Tax or income statements from that country. If there is no tax return, ask the college what it accepts, such as an employer’s letter", "English translations. Ask the college whether they must be certified", "Amounts in the original currency"],
+      "siblings": ["Brothers and sisters in college", "The name of each college, and what your family expects to pay", "Financial aid letters they have received"],
+      "independent": ["Supporting yourself", "Papers that show your situation, such as a court or foster care letter", "Ask each college what it needs if you cannot give information about a parent"],
+      "changed": ["A change in income or high costs", "Proof of the change, such as a letter about a job loss", "Medical or other large bills that insurance did not cover", "Ask each college how to tell it about special circumstances"]
+    }
+  },
+  "intl": {
+    "intro": "Most international students cannot get US government aid, so money from the college matters more. Many colleges use the CSS Profile to decide who gets it. That makes this outage harder on you.",
+    "todo": "What to do",
+    "steps": [
+      "<strong>Do not assume a policy includes you.</strong> Some colleges have written one only for US applicants.",
+      "<strong>Ask about your deadline.</strong> International deadlines can be earlier than the ones for US students.",
+      "<strong>Ask whether there is another form.</strong> Some colleges take their own form or a different application.",
+      "<strong>Ask about translations.</strong> Find out if your family's documents need to be in English and who may translate them.",
+      "<strong>Save the reply.</strong> It is your proof if there is a question later."
+    ],
+    "write": "Write to a college",
+    "choose": "Choose \"International\" on that page and the email will ask if the policy covers you.",
+    "mention": "Colleges that mention international students",
+    "none": "We have not confirmed one yet. Colleges appear here after we check their official pages.",
+    "helpTitle": "Free, official help",
+    "help": "<a href=\"https://educationusa.state.gov/\">EducationUSA</a> is a US government network that advises students in many countries. Its website lists advising centers.",
+    "scam": "Nobody can sell you early access to the CSS Profile. <a href=\"{base}/guides/avoid-scams/\">How to spot a scam</a>"
+  },
+  "counselors": {
+    "description": "A one-page handout about the CSS Profile outage for counselors to share or print.",
+    "heading": "CSS Profile outage: help for your students",
+    "intro": "College Aid Watch is a free list of what colleges have said about late CSS Profiles. Each policy links to the college's own page and shows the date we checked it.",
+    "qr": "QR code for {home}",
+    "facts": "{listed} colleges listed, {checked} checked so far. Free, no account and no ads.",
+    "tell": "Tell your students",
+    "reopen": "College Board expects to reopen the CSS Profile on {date}. This date can change.",
+    "open": "The CSS Profile is open again.",
+    "points": ["Check each college's policy. They are not all the same.", "If a college has said nothing, email its aid office and keep the reply.", "The FAFSA is a separate government form. Students who can file it should still do so.", "Do not use links in messages that claim to be from College Board. Type collegeboard.org into the browser.", "Collect tax and income documents now. Do not email them."],
+    "useful": "Useful pages",
+    "links": ["<a href=\"{base}/colleges/\">All colleges</a>", "<a href=\"{base}/my/\">My list</a>: a student can keep their colleges together, print the list, or send you a link to it", "<a href=\"{base}/email/\">Email writer</a>", "<a href=\"{base}/guides/international/\">International applicants</a>", "<a href=\"{official}\">College Board's official update</a>"],
+    "print": "Print this page"
+  }
+}

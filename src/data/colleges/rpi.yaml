@@ -1,0 +1,39 @@
+name: "Rensselaer Polytechnic Institute"
+aliases:
+  - "RPI"
+state: "NY"
+aidPage: "https://financialaid.rpi.edu/"
+aidEmail: "finaid@rpi.edu"
+phone: "518-276-6813"
+contactPage: "https://financialaid.rpi.edu/contact-us"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "RPI moved its CSS Profile priority date to January 15 for Early Action and Early Decision II applicants."
+sources:
+  - title: "Rensselaer Polytechnic Institute financial aid page"
+    url: "https://financialaid.rpi.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "EA"
+  - "ED2"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "EA"
+    date: "2027-01-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-31"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "RPI moved its CSS Profile priority date to January 15 for Early Action and Early Decision II applicants."

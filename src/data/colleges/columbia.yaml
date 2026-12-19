@@ -1,0 +1,27 @@
+name: "Columbia University"
+aliases: []
+state: "NY"
+aidPage: "https://cc-seas.financialaid.columbia.edu/"
+aidEmail: "ugrad-finaid@columbia.edu"
+phone: "212-854-3711"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Columbia says it will be flexible with applicants delayed by the outage."
+sources:
+  - title: "Columbia information about the College Board outage"
+    url: "https://cc-seas.financialaid.columbia.edu/content/important-information-regarding-college-board"
+verification:
+  type: "email"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Columbia says it will be flexible with applicants delayed by the outage."

@@ -1,0 +1,124 @@
+---
+import Page from '../../../layouts/Page.astro';
+import { getColleges, outage, type Entry } from '../../../lib/data.ts';
+import { deadlineAtRisk, extensionPassed, nextSteps, splitAnswer } from '../../../lib/answer.ts';
+import { NOTICE, unresolved as needsEmail } from '../../../lib/tone.ts';
+import { localToday } from '../../../lib/tracker.ts';
+import { CONTACT_EMAIL } from '../../../config.ts';
+import { formatDate, link, localePaths, toLocale, translator } from '../../../i18n/index.ts';
+
+export async function getStaticPaths() {
+  const colleges = await getColleges();
+  return localePaths().flatMap(({ params }) => colleges.map((c) => ({ params: { ...params, slug: c.slug }, props: { c } })));
+}
+const { c } = Astro.props as { c: Entry };
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const day = (iso: string) => formatDate(locale, iso);
+const proof = { official: 'college.official', email: 'college.email', student: 'college.student' } as const;
+const intl = { included: 'college.intlIncluded', excluded: 'college.intlExcluded', not_stated: 'college.intlUnknown' } as const;
+const today = localToday();
+const ended = extensionPassed(c, today);
+const reported = c.verification?.type === 'student';
+const hasPolicy = c.status !== 'unchecked' && c.status !== 'no_statement';
+const [answer, more] = c.status === 'unchecked' ? [t('college.unchecked'), t('college.uncheckedMore')]
+  : c.status === 'no_statement' ? [t('college.noStatement'), t('college.noStatementMore', { date: day(c.verification!.date) })]
+  : splitAnswer(c.summary);
+const names = (rounds: Entry['rounds']) => new Intl.ListFormat(locale, { type: 'conjunction' }).format(rounds.map((r) => t(`round.${r}`)));
+const steps = nextSteps(c, outage, today).map(({ key, vars }) => t(key, { date: vars?.date ? day(vars.date) : '', rounds: vars?.rounds ? names(vars.rounds) : '' }));
+const deadlines = [...c.deadlines].sort((a, b) => a.date.localeCompare(b.date));
+const atRisk = deadlineAtRisk(c, outage, today);
+const abroad = c.internationalNote ?? (hasPolicy && c.status !== 'not_required' ? t(intl[c.international]) : '');
+const sources = c.sources.length ? c.sources.map((s) => s.url) : c.status === 'no_statement' ? [c.aidPage] : [];
+const history = [...c.history].sort((a, b) => b.date.localeCompare(a.date));
+const page = new URL(link(locale, `/colleges/${c.slug}/`), Astro.site).href;
+const wrong = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Correction: ${c.name}`)}&body=${encodeURIComponent(`${page}\n\n`)}`;
+---
+<Page locale={locale} path={`/colleges/${c.slug}/`} title={t('college.title', { name: c.name })} description={t('college.description', { name: c.name })} image={`/og/${c.slug}.png`}>
+  <article class="text">
+    <p class="back"><a href={link(locale, '/colleges/')}>{t('college.back')}</a></p>
+    <h1><bdi>{c.name}</bdi></h1>
+    <div class={`answer-box ${ended ? 'act' : reported ? 'care' : NOTICE[c.status]}`}>
+      <p class="label">{reported && `${t('colleges.student')}: `}{t(ended ? 'status.extended_passed' : c.status === 'other' ? 'college.says' : `status.${c.status}`)}</p>
+      <p class="answer" lang={hasPolicy ? 'en' : undefined} dir={hasPolicy ? 'ltr' : undefined}>{answer}</p>
+    </div>
+    {more && <p lang={hasPolicy ? 'en' : undefined} dir={hasPolicy ? 'ltr' : undefined}>{more}</p>}
+    {c.verification && <p class="soft small proof">{c.status !== 'no_statement' && <>{t(proof[c.verification.type], { date: day(c.verification.date) })}<br /></>}
+      {sources.map((url) => <a href={url}>{t('college.source')}<span class="hide">: {c.name}</span></a>)}</p>}
+    {locale !== 'en' && <p class="soft small">{t('college.sourcesEnglish')}</p>}
+
+    <h2>{t('college.toDo')}</h2>
+    <ol class="steps">{steps.map((s) => <li>{s}</li>)}</ol>
+    <p class="actions">
+      {(needsEmail(c.status) || reported) && <a class="button" href={`${link(locale, '/email/')}?college=${c.slug}`}>{t('college.write')}</a>}
+      <button type="button" class="button plain needs-js" id="save" data-slug={c.slug} data-add={t('college.save')} data-remove={t('college.unsave')}>{t('college.save')}</button>
+      <a id="see" href={link(locale, '/my/')} hidden>{t('college.seeList')}</a>
+    </p>
+
+    {deadlines.length > 0 && <>
+      <h2>{t('college.deadlines')}</h2>
+      {atRisk && <p><strong>{t('college.beforeNote', { date: day(outage.reopenExpected!) })}</strong></p>}
+      <dl class="facts">
+        {deadlines.map((d) => <div><dt>{t(`round.${d.round}`)}{d.for !== 'all' && <span class="soft who">{t(`for.${d.for}`)}</span>}</dt><dd class={d.date < today ? 'soft' : undefined}>{day(d.date)}{d.date < today && ` (${t('college.passed')})`}</dd></div>)}
+      </dl>
+      <p class="soft small">{t('college.deadlinesNote')}</p>
+    </>}
+
+    {abroad && <>
+      <h2>{t('college.international')}</h2>
+      <p lang={c.internationalNote ? 'en' : undefined} dir={c.internationalNote ? 'ltr' : undefined}>{abroad}</p>
+    </>}
+
+    <h2>{t('college.contact')}</h2>
+    {c.officeClosed && <p><strong lang="en">{c.officeClosed}.</strong></p>}
+    <dl class="facts">
+      {c.aidEmail && <div><dt>{t('college.emailLabel')}</dt><dd><a href={`mailto:${c.aidEmail}`}><bdi>{c.aidEmail}</bdi></a>
+        <button type="button" class="copy needs-js" data-copy={c.aidEmail} data-done={t('college.copied')} data-failed={t('college.copyFailed')}>{t('college.copyEmail')}</button></dd></div>}
+      {c.phone && <div><dt>{t('college.phone')}</dt><dd><a href={`tel:+1-${c.phone}`}><bdi>{c.phone}</bdi></a></dd></div>}
+      <div><dt>{t('college.website')}</dt><dd><a href={c.aidPage}><bdi>{new URL(c.aidPage).hostname.replace(/^www\./, '')}</bdi></a>
+        {c.contactPage && <a class="second" href={c.contactPage}>{t('college.contactPage')}</a>}</dd></div>
+      {c.social.length > 0 && <div><dt>{t('college.social')}</dt><dd class="social">{c.social.map((s) => <a href={s.url}>{s.name}</a>)}<span class="soft who">{t('college.socialNote')}</span></dd></div>}
+    </dl>
+    {!c.aidEmail && <p class="soft small">{t('college.noContact')}</p>}
+    {c.contactChecked && <p class="soft small">{t('college.contactNote', { date: day(c.contactChecked) })}</p>}
+
+    {history.length > 1 && <>
+      <h2>{t('college.history')}</h2>
+      <dl class="facts">
+        {history.map((h) => <div><dt>{day(h.date)}</dt><dd>{t(`status.${h.status}`)}{h.summary && <span class="soft who" lang="en">{h.summary}</span>}</dd></div>)}
+      </dl>
+    </>}
+    <p class="small end">
+      <button type="button" class="copy needs-js" data-copy={page} data-done={t('college.copied')} data-failed={t('college.copyFailed')}>{t('college.share')}</button>
+      <a href={`/colleges/${c.slug}/feed.xml`}>{t('college.feed')}</a>
+      <span>{t('college.wrong')} <a href={wrong}>{t('college.tellUs')}</a></span>
+    </p>
+    <p id="said" role="status" class="hide"></p>
+  </article>
+</Page>
+<script src="../../../scripts/college-page.ts"></script>
+<style>
+  .back { margin-block-end: .35rem; }
+  .back a { display: inline-block; padding-block: .35rem; }
+  .answer-box { --c: var(--ink); border: 2px solid var(--c); margin-block: 1rem .9rem; }
+  .answer-box.act { --c: #9b1c1c; }
+  .answer-box.care { --c: #7a4300; }
+  .answer-box.good { --c: #14532d; }
+  .label { margin: 0; padding: .4rem .9rem; background: var(--c); color: #fff; font-weight: 600; print-color-adjust: exact; }
+  .answer { margin: 0; padding: .85rem .9rem 1rem; color: var(--c); font-size: 1.4375rem; line-height: 1.32; font-weight: 700; text-wrap: pretty; }
+  .proof a { display: inline-block; margin-inline-end: 1rem; padding-block: .3rem; }
+  .steps li { padding-inline-start: .2rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-block-start: 1.1rem; }
+  .facts { margin-block: 0 .8rem; border-block-start: 1px solid var(--line); }
+  .facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1rem; padding-block: .55rem; border-block-end: 1px solid var(--line); }
+  .facts dt { color: var(--soft); }
+  .facts dd { margin: 0; overflow-wrap: anywhere; }
+  .second { display: block; width: fit-content; font-size: .9375rem; padding-block-start: .3rem; }
+  .social a { margin-inline-end: 1rem; }
+  .who { display: block; font-size: .9375rem; }
+  .copy { padding: .3rem 0; border: 0; background: none; color: var(--accent); font-size: .9375rem; text-decoration: underline; text-underline-offset: .16em; cursor: pointer; }
+  .facts .copy { display: block; padding-block-end: 0; }
+  .end { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.5rem; margin-block-start: 2rem; }
+  @media (min-width: 30rem) { .facts div { grid-template-columns: 11rem 1fr; } .answer { font-size: 1.625rem; } }
+  @media print { .copy, .end { display: none; } }
+</style>

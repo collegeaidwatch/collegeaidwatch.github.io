@@ -1,0 +1,46 @@
+---
+import Page from '../../layouts/Page.astro';
+import { COUNTER_URL } from '../../config.ts';
+import { LOCALES, localePaths, toLocale, translator } from '../../i18n/index.ts';
+
+export const getStaticPaths = () => (COUNTER_URL ? localePaths() : []);
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const words = {
+  error: t('stats.error'), since: t('stats.since'), none: t('stats.nobody'), unknown: t('stats.unknown'),
+  'email-copied': t('stats.email-copied'), 'email-opened': t('stats.email-opened'), 'calendar-downloaded': t('stats.calendar-downloaded'),
+};
+---
+<Page locale={locale} path="/stats/" title={t('stats.title')} description={t('stats.description')}>
+  <div class="text">
+    <h1>{t('stats.title')}</h1>
+    <noscript><p>{t('stats.noJs')}</p></noscript>
+    <p id="state" role="status" class="needs-js">{t('stats.loading')}</p>
+    <div id="numbers" hidden data-url={`${COUNTER_URL}/stats`} data-dates={LOCALES[locale].dates} data-words={JSON.stringify(words)}>
+      <dl class="rows total">
+        <div><dt>{t('stats.visits')}</dt><dd id="visits"></dd></div>
+        <div><dt>{t('stats.views')}</dt><dd id="views"></dd></div>
+        <div><dt>{t('stats.countryCount')}</dt><dd id="country-count"></dd></div>
+      </dl>
+      <h2>{t('stats.countries')}</h2>
+      <dl class="rows" id="countries"></dl>
+      <h2>{t('stats.days')}</h2>
+      <table>
+        <thead><tr><th scope="col">{t('stats.day')}</th><th scope="col">{t('stats.visits')}</th><th scope="col">{t('stats.views')}</th></tr></thead>
+        <tbody id="days"></tbody>
+      </table>
+      <section id="actions" hidden><h2>{t('stats.actions')}</h2><dl class="rows" id="events"></dl></section>
+    </div>
+  </div>
+</Page>
+<script src="../../scripts/stats-page.ts"></script>
+<style>
+  .rows { margin-block: 0 1rem; border-block-start: 1px solid var(--line); }
+  .rows :global(div) { display: flex; justify-content: space-between; gap: 1rem; padding-block: .5rem; border-block-end: 1px solid var(--line); }
+  .rows :global(dd) { margin: 0; font-variant-numeric: tabular-nums; }
+  .total dd { font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, table :global(td) { padding-block: .5rem; border-block-end: 1px solid var(--line); text-align: end; font-weight: 400; }
+  th:first-child, table :global(td:first-child) { text-align: start; }
+  th { color: var(--soft); }
+</style>

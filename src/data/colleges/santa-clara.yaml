@@ -1,0 +1,31 @@
+name: "Santa Clara University"
+aliases: []
+state: "CA"
+aidPage: "https://www.scu.edu/financialaid/"
+aidEmail: "onestop@scu.edu"
+phone: "408-551-1000"
+contactPage: "https://www.scu.edu/financialaid/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/santaclarauniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/SantaClaraUniversity"
+  - name: "X"
+    url: "https://x.com/SantaClaraUniv"
+contactChecked: "2026-12-19"
+officeClosed: "Closed until January 4"
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

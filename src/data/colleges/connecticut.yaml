@@ -1,0 +1,33 @@
+name: "Connecticut College"
+aliases: []
+state: "CT"
+aidPage: "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/"
+aidEmail: "finaid@conncoll.edu"
+phone: "860-439-2058"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/ConnCollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/ConnecticutCollege"
+  - name: "X"
+    url: "https://www.x.com/ConnCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "Connecticut College has noted the outage. It has not said how late forms will be handled."
+sources:
+  - title: "Connecticut College financial aid page"
+    url: "https://www.conncoll.edu/financial-aid/applying-for-financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Connecticut College has noted the outage. It has not said how late forms will be handled."

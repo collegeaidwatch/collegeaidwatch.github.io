@@ -1,0 +1,34 @@
+name: "University of California, Los Angeles"
+aliases:
+  - "UCLA"
+state: "CA"
+aidPage: "https://financialaid.ucla.edu/how-aid-works/apply-for-aid"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.ucla.edu/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/uclafinancialaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/uclafinancialaid"
+  - name: "X"
+    url: "https://x.com/uclafinaid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of California, Los Angeles financial aid page"
+    url: "https://financialaid.ucla.edu/how-aid-works/apply-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

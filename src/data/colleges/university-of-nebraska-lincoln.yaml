@@ -1,0 +1,27 @@
+name: "University of Nebraska-Lincoln"
+aliases: []
+state: "NE"
+aidPage: "https://financialaid.unl.edu/apply-funds/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.unl.edu/additional-information/contact-information/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Nebraska-Lincoln financial aid page"
+    url: "https://financialaid.unl.edu/apply-funds/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,21 @@
+name: Check college pages for changes
+on:
+  schedule: [{ cron: '23 11 * * *' }]
+  workflow_dispatch:
+permissions: { contents: read, issues: write }
+concurrency: { group: monitor, cancel-in-progress: false }
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 26, cache: npm }
+      - run: npm ci
+      - uses: actions/cache/restore@v5
+        with: { path: monitor-state, key: 'monitor-${{ github.run_id }}', restore-keys: monitor- }
+      - run: node scripts/monitor.ts
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+      - uses: actions/cache/save@v5
+        with: { path: monitor-state, key: 'monitor-${{ github.run_id }}' }

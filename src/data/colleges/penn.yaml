@@ -1,0 +1,28 @@
+name: "University of Pennsylvania"
+aliases:
+  - "UPenn"
+state: "PA"
+aidPage: "https://srfs.upenn.edu/financial-aid"
+aidEmail: "sfsmail@pobox.upenn.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "A student reports that Penn will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."
+sources:
+  - title: "Penn financial aid page"
+    url: "https://srfs.upenn.edu/financial-aid"
+verification:
+  type: "student"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "A student reports that Penn will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."

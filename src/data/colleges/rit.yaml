@@ -1,0 +1,32 @@
+name: "Rochester Institute of Technology"
+aliases:
+  - "RIT"
+state: "NY"
+aidPage: "https://www.rit.edu/admissions/financial-aid/first-years"
+aidEmail: null
+phone: null
+contactPage: "https://www.rit.edu/admissions/aid/contact"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/RITTigers"
+  - name: "Facebook"
+    url: "https://www.facebook.com/RITtigers"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "RIT does not use the CSS Profile. Submit the FAFSA."
+sources:
+  - title: "Rochester Institute of Technology financial aid page"
+    url: "https://www.rit.edu/admissions/financial-aid/first-years"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "RIT does not use the CSS Profile. Submit the FAFSA."

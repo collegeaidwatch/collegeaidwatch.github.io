@@ -1,0 +1,39 @@
+name: "Bowdoin College"
+aliases: []
+state: "ME"
+aidPage: "https://www.bowdoin.edu/student-aid/"
+aidEmail: "sao@bowdoin.edu"
+phone: "207-725-3144"
+contactPage: "https://www.bowdoin.edu/student-aid/contact/index.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/bowdoincollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Bowdoin"
+  - name: "X"
+    url: "https://x.com/bowdoincollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "unchanged"
+summary: "Bowdoin has not moved its deadlines. It will contact Early Decision II applicants if the outage continues into January."
+sources:
+  - title: "Bowdoin College financial aid page"
+    url: "https://admissions.bowdoin.edu/portal/faq-cb-outage"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "International applicants (except Canadians) send aid materials after they are admitted."
+deadlines:
+  - round: "ED2"
+    date: "2027-01-05"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "unchanged"
+    summary: "Bowdoin has not moved its deadlines. It will contact Early Decision II applicants if the outage continues into January."

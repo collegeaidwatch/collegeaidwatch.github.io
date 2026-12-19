@@ -1,0 +1,31 @@
+name: "California Institute of Technology"
+aliases: []
+state: "CA"
+aidPage: "https://www.finaid.caltech.edu/"
+aidEmail: "finaid@caltech.edu"
+phone: null
+contactPage: "https://www.finaid.caltech.edu/contact"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "REA"
+    date: "2026-12-15"
+    for: "international"
+  - round: "RD"
+    date: "2027-03-16"
+    for: "international"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

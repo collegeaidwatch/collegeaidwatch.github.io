@@ -1,0 +1,42 @@
+name: "Harvey Mudd College"
+aliases:
+  - "HMC"
+state: "CA"
+aidPage: "https://www.hmc.edu/admission/afford/"
+aidEmail: "financial_aid@hmc.edu"
+phone: "909-621-8055"
+contactPage: "https://www.hmc.edu/admission/connect/contact-admission-and-financial-aid/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/harvey_mudd"
+  - name: "Facebook"
+    url: "https://www.facebook.com/harveymuddcollege"
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 18 to January 3"
+status: "alternative"
+summary: "Early Decision I applicants should upload documents to Harvey Mudd's own portal and finish the CSS Profile when it returns. Later rounds should plan to use IDOC."
+sources:
+  - title: "Harvey Mudd College financial aid page"
+    url: "https://www.hmc.edu/admission/2026/12/01/college-board-css-profile-and-idoc-down/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "us"
+  - round: "ED2"
+    date: "2027-01-05"
+    for: "us"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "us"
+history:
+  - date: "2026-12-19"
+    status: "alternative"
+    summary: "Early Decision I applicants should upload documents to Harvey Mudd's own portal and finish the CSS Profile when it returns. Later rounds should plan to use IDOC."

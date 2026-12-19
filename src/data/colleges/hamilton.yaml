@@ -1,0 +1,31 @@
+name: "Hamilton College"
+aliases: []
+state: "NY"
+aidPage: "https://www.hamilton.edu/admission/finaid"
+aidEmail: "finaid@hamilton.edu"
+phone: "315-859-4434"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/hamiltoncollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/hamiltoncollege"
+  - name: "X"
+    url: "https://x.com/HamiltonCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

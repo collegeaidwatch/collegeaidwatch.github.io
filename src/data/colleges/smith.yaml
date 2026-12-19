@@ -1,0 +1,43 @@
+name: "Smith College"
+aliases: []
+state: "MA"
+aidPage: "https://www.smith.edu/admission-aid/tuition-aid-applicants/first-year-applicants"
+aidEmail: "sfs@smith.edu"
+phone: "413-585-2530"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/smithcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/smithcollege"
+  - name: "X"
+    url: "https://x.com/smithcollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Smith moved its aid deadline to January 22 for Early Decision II applicants."
+sources:
+  - title: "Smith College financial aid page"
+    url: "https://www.smith.edu/admission-aid/tuition-aid-applicants/first-year-applicants"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+newDeadline: "2027-01-22"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-22"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-25"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Smith moved its aid deadline to January 22 for Early Decision II applicants."

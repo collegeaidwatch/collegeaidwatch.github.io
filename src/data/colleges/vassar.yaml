@@ -1,0 +1,32 @@
+name: "Vassar College"
+aliases: []
+state: "NY"
+aidPage: "https://offices.vassar.edu/student-financial-services/financial-aid/prospective-students/"
+aidEmail: "finaid@vassar.edu"
+phone: "845-437-5320"
+contactPage: "https://offices.vassar.edu/student-financial-services/contact/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/vassarcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/vassarcollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "alternative"
+summary: "Early Decision applicants can send documents through Vassar's own Dropbox. Regular Decision applicants should wait for instructions."
+sources:
+  - title: "Vassar College financial aid page"
+    url: "https://offices.vassar.edu/student-financial-services/financial-aid/prospective-students/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "alternative"
+    summary: "Early Decision applicants can send documents through Vassar's own Dropbox. Regular Decision applicants should wait for instructions."

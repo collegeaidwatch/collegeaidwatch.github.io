@@ -1,0 +1,12 @@
+name: "University at Buffalo"
+aliases:
+  - "UB"
+  - "SUNY"
+state: "NY"
+aidPage: "https://www.buffalo.edu/financialaid.html"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+status: "unchecked"

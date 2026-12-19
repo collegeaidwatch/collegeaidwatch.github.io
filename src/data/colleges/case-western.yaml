@@ -1,0 +1,28 @@
+name: "Case Western Reserve University"
+aliases:
+  - "CWRU"
+state: "OH"
+aidPage: "https://case.edu/financialaid/"
+aidEmail: "financialaid@case.edu"
+phone: "216-368-4530"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "wait"
+summary: "Case Western asks students to submit the FAFSA now and the CSS Profile as soon as it is available."
+sources:
+  - title: "Case Western Reserve University financial aid page"
+    url: "https://case.edu/admission/apply/deadlines-and-requirements"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "wait"
+    summary: "Case Western asks students to submit the FAFSA now and the CSS Profile as soon as it is available."

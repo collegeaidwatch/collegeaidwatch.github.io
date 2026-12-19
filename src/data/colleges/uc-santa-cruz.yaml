@@ -1,0 +1,16 @@
+name: "University of California, Santa Cruz"
+aliases:
+  - "UCSC"
+  - "UC Santa Cruz"
+state: "CA"
+aidPage: "https://financialaid.ucsc.edu/apply-for-aid/"
+aidEmail: "finaid@ucsc.edu"
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/ucscfinaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UCSCfinaid"
+contactChecked: "2026-12-19"
+status: "unchecked"

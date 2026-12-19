@@ -1,0 +1,27 @@
+name: "Stanford University"
+aliases: []
+state: "CA"
+aidPage: "https://financialaid.stanford.edu/"
+aidEmail: "financialaid@stanford.edu"
+phone: null
+contactPage: "https://financialaid.stanford.edu/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Stanford will not penalize delays caused by the outage. New instructions for tax documents are due by January 8."
+sources:
+  - title: "Stanford University financial aid page"
+    url: "https://financialaid.stanford.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Stanford will not penalize delays caused by the outage. New instructions for tax documents are due by January 8."

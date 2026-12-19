@@ -1,0 +1,15 @@
+name: "Southern New Hampshire University"
+aliases:
+  - "SNHU"
+state: "NH"
+aidPage: "https://www.snhu.edu/tuition-and-financial-aid"
+aidEmail: "sfscampus@snhu.edu"
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/snhu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/snhu"
+contactChecked: "2026-12-19"
+status: "unchecked"

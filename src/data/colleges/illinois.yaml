@@ -1,0 +1,28 @@
+name: "University of Illinois Urbana-Champaign"
+aliases:
+  - "UIUC"
+state: "IL"
+aidPage: "https://www.osfa.illinois.edu/"
+aidEmail: "finaid@illinois.edu"
+phone: "217-333-0100"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Illinois Urbana-Champaign financial aid page"
+    url: "https://www.osfa.illinois.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

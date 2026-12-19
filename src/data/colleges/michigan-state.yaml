@@ -1,0 +1,28 @@
+name: "Michigan State University"
+aliases:
+  - "MSU"
+state: "MI"
+aidPage: "https://finaid.msu.edu/fafsa"
+aidEmail: "onestop@msu.edu"
+phone: "517-432-8000"
+contactPage: "https://finaid.msu.edu/about/contact"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Michigan State University financial aid page"
+    url: "https://finaid.msu.edu/fafsa"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,28 @@
+name: "University of South Florida"
+aliases:
+  - "USF"
+state: "FL"
+aidPage: "https://www.usf.edu/financial-aid/apply/"
+aidEmail: null
+phone: "813-974-4700"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of South Florida financial aid page"
+    url: "https://www.usf.edu/financial-aid/apply/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,31 @@
+name: "Wesleyan University"
+aliases: []
+state: "CT"
+aidPage: "https://www.wesleyan.edu/finaid/"
+aidEmail: "finaid@wesleyan.edu"
+phone: "860-685-2800"
+contactPage: "https://www.wesleyan.edu/finaid/contact.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/wesleyan_u"
+  - name: "Facebook"
+    url: "https://www.facebook.com/wesleyan.university"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Wesleyan says it will be flexible on all deadlines."
+sources:
+  - title: "Wesleyan University financial aid page"
+    url: "https://www.wesleyan.edu/finaid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Wesleyan says it will be flexible on all deadlines."

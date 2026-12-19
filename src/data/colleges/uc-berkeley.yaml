@@ -1,0 +1,31 @@
+name: "University of California, Berkeley"
+aliases:
+  - "UC Berkeley"
+  - "Cal"
+state: "CA"
+aidPage: "https://financialaid.berkeley.edu/apply-now/apply-for-aid/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.berkeley.edu/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/UCBerkeleyOfficial"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of California, Berkeley financial aid page"
+    url: "https://financialaid.berkeley.edu/apply-now/apply-for-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

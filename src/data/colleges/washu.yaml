@@ -1,0 +1,33 @@
+name: "Washington University in St. Louis"
+aliases:
+  - "WashU"
+  - "WUSTL"
+state: "MO"
+aidPage: "https://financialaid.washu.edu/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.washu.edu/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/washuadmissions"
+  - name: "Facebook"
+    url: "https://www.facebook.com/WashU"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "WashU says the outage will not affect admission or the aid you are eligible for."
+sources:
+  - title: "Washington University in St. Louis financial aid page"
+    url: "https://financialaid.washu.edu/updates-on-the-css-profile-outage/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "WashU says the outage will not affect admission or the aid you are eligible for."

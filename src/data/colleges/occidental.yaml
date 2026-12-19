@@ -1,0 +1,43 @@
+name: "Occidental College"
+aliases: []
+state: "CA"
+aidPage: "https://www.oxy.edu/financial-aid/apply"
+aidEmail: "finaid@oxy.edu"
+phone: "323-259-2548"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/oxy.financial.aid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/oxyfinaid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "Occidental asks applicants to wait for guidance if they have not finished the CSS Profile or uploaded documents to IDOC."
+sources:
+  - title: "Occidental College financial aid page"
+    url: "https://www.oxy.edu/financial-aid/apply"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: "Non-US citizens applying for need-based aid submit the International Student Financial Form."
+deadlines:
+  - round: "ED"
+    date: "2026-11-01"
+    for: "all"
+  - round: "EA"
+    date: "2026-11-01"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-10"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-10"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Occidental asks applicants to wait for guidance if they have not finished the CSS Profile or uploaded documents to IDOC."

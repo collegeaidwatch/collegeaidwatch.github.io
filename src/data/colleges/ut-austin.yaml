@@ -1,0 +1,32 @@
+name: "University of Texas at Austin"
+aliases:
+  - "UT Austin"
+state: "TX"
+aidPage: "https://onestop.utexas.edu/managing-costs/scholarships-financial-aid/apply/"
+aidEmail: "onestop@utexas.edu"
+phone: "512-232-6988"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/texasonestop"
+  - name: "Facebook"
+    url: "https://www.facebook.com/TexasOneStop"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Texas at Austin financial aid page"
+    url: "https://onestop.utexas.edu/managing-costs/scholarships-financial-aid/apply/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

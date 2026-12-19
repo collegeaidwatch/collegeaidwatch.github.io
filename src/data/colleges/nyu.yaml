@@ -1,0 +1,11 @@
+name: "New York University"
+aliases:
+  - "NYU"
+state: "NY"
+aidPage: "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html"
+aidEmail: "financial.aid@nyu.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+status: "unchecked"

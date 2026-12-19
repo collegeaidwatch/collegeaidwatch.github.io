@@ -1,0 +1,65 @@
+---
+import Page from '../../layouts/Page.astro';
+import { CONTACT_EMAIL, REPORT_URL, TURNSTILE_KEY } from '../../config.ts';
+import { getColleges } from '../../lib/data.ts';
+import { localePaths, toLocale, translator } from '../../i18n/index.ts';
+export const getStaticPaths = () => (REPORT_URL ? localePaths() : []);
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const colleges = await getColleges();
+const errors = { college: t('report.errCollege'), date: t('report.errDate'), text: t('report.errText'), link: t('report.errLink'), robot: t('report.errRobot'), other: t('report.errOther') };
+---
+<Page locale={locale} path="/report/" title={t('report.title')} description={t('report.description')}>
+  <div class="text">
+    <h1>{t('report.title')}</h1>
+    <p class="intro">{t('report.intro')}</p>
+    <p class="warn"><strong>{t('report.warning')}</strong></p>
+    <noscript><p>{t('report.noJs')} {CONTACT_EMAIL && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}</p></noscript>
+    <form id="report" class="needs-js" action={REPORT_URL} data-errors={JSON.stringify(errors)} data-sending={t('report.sending')}>
+      <div><label for="college">{t('email.college')}</label>
+        <select id="college" name="college" required><option value="">{t('email.choose')}</option>{colleges.map((c) => <option value={c.slug}>{c.name}</option>)}</select></div>
+      <div><label for="date">{t('report.date')}</label><input id="date" name="date" type="date" min="2026-11-26" required /></div>
+      <div><label for="text">{t('report.text')}</label><textarea id="text" name="text" rows="8" minlength="20" maxlength="3000" required></textarea></div>
+      <div><label for="link">{t('report.link')}</label><input id="link" name="link" type="text" inputmode="url" maxlength="300" placeholder="https://" /></div>
+      <div class="hide" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+      <div class="cf-turnstile" data-sitekey={TURNSTILE_KEY}></div>
+      <div><button class="button">{t('report.send')}</button> <p id="said" role="status"></p></div>
+      <p class="soft small">{t('report.after')}</p>
+      <p class="soft small">{t('report.check')}</p>
+    </form>
+    <p id="done" tabindex="-1" hidden>{t('report.done')}</p>
+  </div>
+  <script is:inline async defer src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
+</Page>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#report')!;
+  const said = document.querySelector<HTMLElement>('#said')!;
+  const button = form.querySelector('button')!;
+  const errors = JSON.parse(form.dataset.errors!);
+  const wanted = new URLSearchParams(location.search).get('college');
+  const select = form.querySelector('select')!;
+  if (wanted && [...select.options].some((o) => o.value === wanted)) select.value = wanted;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    button.disabled = true;
+    said.textContent = form.dataset.sending!;
+    const result = await fetch(form.action, { method: 'POST', body: new FormData(form) }).then((r) => r.json()).then((j) => j.result).catch(() => 'other');
+    button.disabled = false;
+    if (result === 'ok') {
+      form.hidden = true;
+      const done = document.querySelector<HTMLElement>('#done')!;
+      done.hidden = false;
+      done.focus();
+    } else {
+      said.textContent = errors[result] ?? errors.other;
+      (window as any).turnstile?.reset();
+      form.querySelector<HTMLElement>(`#${result}`)?.focus();
+    }
+  });
+</script>
+<style>
+  .intro { margin-block: .6rem 1rem; }
+  .warn { padding-block: .7rem; border-block: 1px solid var(--line); }
+  form { display: grid; gap: 1.1rem; }
+  #said { margin-block: .5rem 0; min-height: 1.6rem; }
+</style>

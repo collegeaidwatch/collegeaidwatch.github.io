@@ -1,0 +1,40 @@
+name: "Pitzer College"
+aliases: []
+state: "CA"
+aidPage: "https://www.pitzer.edu/offices/financial-aid/apply-aid"
+aidEmail: "financial_aid@pitzer.edu"
+phone: "909-621-8208"
+contactPage: "https://www.pitzer.edu/offices/financial-aid/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/pitzercollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/PitzerCollege"
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 21 to January 3"
+status: "acknowledged"
+summary: "Pitzer has posted that the CSS Profile and IDOC are unavailable. It has not said how late forms will be handled."
+sources:
+  - title: "Pitzer College financial aid page"
+    url: "https://www.pitzer.edu/offices/financial-aid/apply-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-10"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-10"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Pitzer has posted that the CSS Profile and IDOC are unavailable. It has not said how late forms will be handled."

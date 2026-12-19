@@ -1,0 +1,34 @@
+name: "Lehman College"
+aliases:
+  - "CUNY"
+state: "NY"
+aidPage: "https://www.lehman.edu/financial-aid/fafsa-form/"
+aidEmail: null
+phone: "718-960-8545"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/lehmancuny"
+  - name: "Facebook"
+    url: "https://www.facebook.com/LehmanCUNY"
+  - name: "X"
+    url: "https://x.com/LehmanCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Lehman College financial aid page"
+    url: "https://www.lehman.edu/financial-aid/fafsa-form/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

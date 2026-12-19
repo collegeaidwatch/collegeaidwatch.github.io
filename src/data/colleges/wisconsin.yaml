@@ -1,0 +1,28 @@
+name: "University of Wisconsin-Madison"
+aliases:
+  - "UW Madison"
+state: "WI"
+aidPage: "https://financialaid.wisc.edu/applying/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "UW-Madison no longer requires the CSS Profile for students starting in fall 2027. Submit the FAFSA."
+sources:
+  - title: "University of Wisconsin-Madison financial aid page"
+    url: "https://financialaid.wisc.edu/applying/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "UW-Madison no longer requires the CSS Profile for students starting in fall 2027. Submit the FAFSA."

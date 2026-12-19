@@ -1,0 +1,31 @@
+name: "Howard University"
+aliases: []
+state: "DC"
+aidPage: "https://financialservices.howard.edu/financial-aid/financial-aid-basics/how-apply-federal-aid"
+aidEmail: "finaid@howard.edu"
+phone: "202-806-3345"
+contactPage: "https://financialservices.howard.edu/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/howardfinaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/HowardU"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Howard University financial aid page"
+    url: "https://financialservices.howard.edu/financial-aid/financial-aid-basics/how-apply-federal-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

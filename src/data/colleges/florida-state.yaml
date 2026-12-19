@@ -1,0 +1,32 @@
+name: "Florida State University"
+aliases:
+  - "FSU"
+state: "FL"
+aidPage: "https://financialaid.fsu.edu/apply-aid/new-students"
+aidEmail: "financialaid@fsu.edu"
+phone: "850-644-0539"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/floridastateuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Florida-State-University-Office-of-Financial-Aid-623192461148137"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Florida State University financial aid page"
+    url: "https://financialaid.fsu.edu/apply-aid/new-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

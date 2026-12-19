@@ -1,0 +1,27 @@
+name: "Illinois State University"
+aliases: []
+state: "IL"
+aidPage: "https://financialaid.illinoisstate.edu/process/"
+aidEmail: "financialaid@illinoisstate.edu"
+phone: "309-438-2231"
+contactPage: "https://financialaid.illinoisstate.edu/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Illinois State University financial aid page"
+    url: "https://financialaid.illinoisstate.edu/process/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

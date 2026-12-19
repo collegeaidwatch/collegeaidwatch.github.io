@@ -1,0 +1,29 @@
+name: "University of North Carolina at Chapel Hill"
+aliases:
+  - "UNC"
+state: "NC"
+aidPage: "https://studentaid.unc.edu/"
+aidEmail: "help@studentaid.unc.edu"
+phone: "919-962-8396"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "UNC is not holding Early Action applicants to the December 1 deadline. It will set a new date once the form is back."
+sources:
+  - title: "University of North Carolina at Chapel Hill financial aid page"
+    url: "https://studentaid.unc.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "EA"
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "UNC is not holding Early Action applicants to the December 1 deadline. It will set a new date once the form is back."

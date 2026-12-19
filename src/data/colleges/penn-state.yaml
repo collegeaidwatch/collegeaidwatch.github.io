@@ -1,0 +1,33 @@
+name: "Pennsylvania State University"
+aliases:
+  - "Penn State"
+  - "PSU"
+state: "PA"
+aidPage: "https://www.psu.edu/costs-aid/apply-for-aid"
+aidEmail: null
+phone: null
+contactPage: "https://www.psu.edu/costs-aid/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/pennstate"
+  - name: "Facebook"
+    url: "https://www.facebook.com/pennstate"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Pennsylvania State University financial aid page"
+    url: "https://www.psu.edu/costs-aid/apply-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

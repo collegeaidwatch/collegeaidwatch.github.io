@@ -1,0 +1,27 @@
+name: "Elon University"
+aliases: []
+state: "NC"
+aidPage: "https://www.elon.edu/u/admissions/undergraduate/financial-aid/applying-for-financial-aid/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "Elon no longer requires the CSS Profile for its need-based aid. Submit the FAFSA."
+sources:
+  - title: "Elon University financial aid page"
+    url: "https://www.elon.edu/u/admissions/undergraduate/financial-aid/applying-for-financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Elon no longer requires the CSS Profile for its need-based aid. Submit the FAFSA."

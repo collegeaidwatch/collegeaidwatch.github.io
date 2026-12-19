@@ -1,0 +1,32 @@
+name: "University of Washington"
+aliases:
+  - "UW"
+state: "WA"
+aidPage: "https://www.washington.edu/financialaid/undergraduate-aid/apply-for-receive-aid/"
+aidEmail: null
+phone: "206-543-6101"
+contactPage: "https://www.washington.edu/financialaid/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/uofwa"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UofWA"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Washington financial aid page"
+    url: "https://www.washington.edu/financialaid/undergraduate-aid/apply-for-receive-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,35 @@
+name: Publish site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '17 9 * * *' }]
+  workflow_dispatch:
+  workflow_call:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-node@v7
+        with: { node-version: 26, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          PUBLIC_REPO_URL: ${{ vars.REPO_URL }}
+          PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          PUBLIC_COUNTER_URL: ${{ vars.COUNTER_URL }}
+          PUBLIC_REPORT_URL: ${{ vars.REPORT_URL }}
+          PUBLIC_TURNSTILE_KEY: ${{ vars.TURNSTILE_KEY }}
+      - run: node scripts/check-links.ts --internal
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.go.outputs.page_url }}' }
+    steps:
+      - id: go
+        uses: actions/deploy-pages@v5

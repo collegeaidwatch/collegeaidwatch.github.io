@@ -1,0 +1,16 @@
+name: "California State University, Sacramento"
+aliases:
+  - "Sac State"
+  - "Cal State"
+state: "CA"
+aidPage: "https://www.csus.edu/apply/financial-aid-scholarships/apply-for-aid/"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/sacstate"
+  - name: "Facebook"
+    url: "https://www.facebook.com/sacstate"
+contactChecked: "2026-12-19"
+status: "unchecked"

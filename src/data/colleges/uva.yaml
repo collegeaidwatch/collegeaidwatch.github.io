@@ -1,0 +1,28 @@
+name: "University of Virginia"
+aliases:
+  - "UVA"
+state: "VA"
+aidPage: "https://sfs.virginia.edu/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "no_penalty"
+summary: "A student reports that UVA will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."
+sources:
+  - title: "UVA financial aid page"
+    url: "https://sfs.virginia.edu/"
+verification:
+  type: "student"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "A student reports that UVA will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."

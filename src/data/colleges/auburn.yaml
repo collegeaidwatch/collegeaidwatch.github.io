@@ -1,0 +1,31 @@
+name: "Auburn University"
+aliases: []
+state: "AL"
+aidPage: "https://auburn.edu/administration/finaid/apply/first-year-students.php"
+aidEmail: "finaid7@auburn.edu"
+phone: "334-844-4634"
+contactPage: "https://auburn.edu/administration/finaid/resources/contact-us.php"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/auburnu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/auburnu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Auburn University financial aid page"
+    url: "https://auburn.edu/administration/finaid/apply/first-year-students.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

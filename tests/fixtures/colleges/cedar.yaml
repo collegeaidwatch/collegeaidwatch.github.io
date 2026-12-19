@@ -1,0 +1,7 @@
+name: Example Cedar College
+state: OH
+aidPage: https://aid.example.edu/cedar
+status: no_statement
+verification: {type: official, date: "2026-12-18"}
+deadlines: [{round: RD, date: "2027-02-01"}]
+history: [{date: "2026-12-18", status: no_statement}]

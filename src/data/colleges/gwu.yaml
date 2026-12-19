@@ -1,0 +1,29 @@
+name: "George Washington University"
+aliases:
+  - "GW"
+  - "GWU"
+state: "DC"
+aidPage: "https://financialaid.gwu.edu/"
+aidEmail: "finaid@gwu.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "GW says applicants will not be disadvantaged in its aid process because of the outage. It will process documents when they become available."
+sources:
+  - title: "George Washington University statement"
+    url: "https://undergraduate.admissions.gwu.edu/financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "GW says applicants will not be disadvantaged in its aid process because of the outage. It will process documents when they become available."

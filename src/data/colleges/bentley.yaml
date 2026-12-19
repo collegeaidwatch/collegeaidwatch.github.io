@@ -1,0 +1,30 @@
+name: "Bentley University"
+aliases: []
+state: "MA"
+aidPage: "https://www.bentley.edu/offices/student-financial-services/applying-aid-prospective-students"
+aidEmail: "sfs@bentley.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "Bentley has noted the outage and its January 15 priority deadline. It asks students to send all other aid materials now."
+sources:
+  - title: "Bentley University financial aid page"
+    url: "https://www.bentley.edu/offices/student-financial-services/applying-aid-prospective-students"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Bentley has noted the outage and its January 15 priority deadline. It asks students to send all other aid materials now."

@@ -1,0 +1,11 @@
+name: "Texas A&M University"
+aliases:
+  - "TAMU"
+state: "TX"
+aidPage: "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+status: "unchecked"

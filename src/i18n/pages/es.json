@@ -1,0 +1,59 @@
+{
+  "ready": {
+    "intro": "Reúne tus documentos ahora para poder completar el formulario rápidamente cuando vuelva.",
+    "legend": "Marca cada pregunta si tu respuesta es sí",
+    "note": "Tus respuestas cambian la lista de abajo. No se guardan ni se envían.",
+    "list": "Tu lista",
+    "source": "El primer grupo sigue la <a href=\"https://cssprofile.collegeboard.org/help-center/what-documents-do-i-need-complete-css-profile\">lista de documentos de College Board</a>. Los demás grupos son cosas que las universidades pueden pedir. Cada una decide, así que revisa su sitio web.",
+    "keep": "<strong>Por ahora, guarda estos documentos en casa.</strong> Envíalos solo por el formulario oficial o por el portal de la universidad. <a href=\"{base}/guides/avoid-scams/\">Cómo reconocer una estafa</a>",
+    "questions": {
+      "apart": "¿Tus padres están divorciados o separados, o nunca se casaron entre sí?",
+      "business": "¿Tu padre o tu madre tiene un negocio o una granja?",
+      "abroad": "¿Tu familia gana dinero o paga impuestos fuera de EE. UU.?",
+      "siblings": "¿Un hermano o una hermana estará en la universidad el próximo año?",
+      "independent": "¿Te mantienes por tu cuenta, o has estado en hogares de acogida o sin padres?",
+      "changed": "¿Han bajado los ingresos de tu familia o han tenido gastos médicos grandes?"
+    },
+    "groups": {
+      "core": ["Para todos", "Tu última declaración federal de impuestos con todos sus anexos, si presentaste una", "La última declaración federal de impuestos de tus padres con todos sus anexos, en la mayoría de los casos", "Formularios W-2 y otros comprobantes de ingresos de este año", "Comprobantes de ingresos y beneficios que no pagan impuestos", "Estados de cuenta bancarios", "Documentos de ahorros, inversiones, propiedades y otros bienes", "Una lista de tus universidades y sus fechas límite de ayuda"],
+      "apart": ["Padres que viven separados", "Pregunta a cada universidad si necesita información de ambos padres", "Los datos de contacto de tu otro padre o madre, que quizás tenga que completar su propio formulario", "Si no tienes contacto con esa persona, pregunta a cada universidad cómo pedir una exención (waiver). Hazlo pronto", "Comprobantes de manutención infantil pagada o recibida"],
+      "business": ["Negocio o granja", "Formularios de impuestos del negocio o la granja", "Un cálculo reciente de cuánto vale el negocio o la granja y cuánto debe", "Pregunta a cada universidad si quiere un formulario adicional para el negocio o la granja"],
+      "abroad": ["Ingresos fuera de EE. UU.", "Documentos de impuestos o de ingresos de ese país. Si no hay declaración de impuestos, pregunta a la universidad qué acepta, por ejemplo una carta del empleador", "Traducciones al inglés. Pregunta a la universidad si deben ser certificadas", "Las cantidades en la moneda original"],
+      "siblings": ["Hermanos en la universidad", "El nombre de cada universidad y lo que tu familia espera pagar", "Las cartas de ayuda financiera que hayan recibido"],
+      "independent": ["Si te mantienes por tu cuenta", "Papeles que muestren tu situación, como una carta de un tribunal o del sistema de acogida", "Pregunta a cada universidad qué necesita si no puedes dar información sobre tu padre o tu madre"],
+      "changed": ["Cambio de ingresos o gastos altos", "Una prueba del cambio, como una carta sobre la pérdida de un empleo", "Facturas médicas u otras facturas grandes que el seguro no cubrió", "Pregunta a cada universidad cómo informarle de circunstancias especiales"]
+    }
+  },
+  "intl": {
+    "intro": "La mayoría de los estudiantes internacionales no puede recibir ayuda del gobierno de EE. UU., así que el dinero de la universidad importa más. Muchas universidades usan el CSS Profile para decidir quién lo recibe. Por eso esta interrupción es más difícil para ti.",
+    "todo": "Qué hacer",
+    "steps": [
+      "<strong>No supongas que una política te incluye.</strong> Algunas universidades han escrito una solo para solicitantes de EE. UU.",
+      "<strong>Pregunta por tu fecha límite.</strong> La de los solicitantes internacionales puede ser anterior a la de los estudiantes de EE. UU.",
+      "<strong>Pregunta si hay otro formulario.</strong> Algunas universidades aceptan su propio formulario u otra solicitud.",
+      "<strong>Pregunta por las traducciones.</strong> Averigua si los documentos de tu familia deben estar en inglés y quién puede traducirlos.",
+      "<strong>Guarda la respuesta.</strong> Es tu prueba si surge una duda más adelante."
+    ],
+    "write": "Escribir a una universidad",
+    "choose": "Elige «Internacional» en esa página y el correo preguntará si la política te incluye.",
+    "mention": "Universidades que mencionan a los estudiantes internacionales",
+    "none": "Todavía no hemos confirmado ninguna. Las universidades aparecen aquí después de que revisamos sus páginas oficiales.",
+    "helpTitle": "Ayuda oficial y gratuita",
+    "help": "<a href=\"https://educationusa.state.gov/\">EducationUSA</a> es una red del gobierno de EE. UU. que orienta a estudiantes en muchos países. Su sitio web tiene una lista de centros de asesoría.",
+    "scam": "Nadie puede venderte acceso anticipado al CSS Profile. <a href=\"{base}/guides/avoid-scams/\">Cómo reconocer una estafa</a>"
+  },
+  "counselors": {
+    "description": "Una hoja sobre la interrupción del CSS Profile para que los consejeros la compartan o la impriman.",
+    "heading": "Interrupción del CSS Profile: ayuda para tus estudiantes",
+    "intro": "College Aid Watch es una lista gratuita de lo que las universidades han dicho sobre los CSS Profiles tardíos. Cada política enlaza a la página de la universidad y muestra la fecha en que la verificamos.",
+    "qr": "Código QR de {home}",
+    "facts": "{listed} universidades en la lista, {checked} verificadas hasta ahora. Gratis, sin cuenta y sin anuncios.",
+    "tell": "Qué decir a tus estudiantes",
+    "reopen": "College Board espera reabrir el CSS Profile el {date}. Esta fecha puede cambiar.",
+    "open": "El CSS Profile está abierto de nuevo.",
+    "points": ["Revisen la política de cada universidad. No todas son iguales.", "Si una universidad no ha dicho nada, escriban a su oficina de ayuda financiera y guarden la respuesta.", "La FAFSA es un formulario aparte, del gobierno. Quienes puedan presentarla deben hacerlo de todos modos.", "No usen enlaces de mensajes que dicen ser de College Board. Escriban collegeboard.org en el navegador.", "Reúnan ahora los documentos de impuestos e ingresos. No los envíen por correo electrónico."],
+    "useful": "Páginas útiles",
+    "links": ["<a href=\"{base}/colleges/\">Todas las universidades</a>", "<a href=\"{base}/my/\">Mi lista</a>: un estudiante puede reunir sus universidades, imprimir la lista o enviarte un enlace", "<a href=\"{base}/email/\">Ayuda para escribir un correo</a>", "<a href=\"{base}/guides/international/\">Solicitantes internacionales</a>", "<a href=\"{official}\">Aviso oficial de College Board</a>"],
+    "print": "Imprimir esta página"
+  }
+}

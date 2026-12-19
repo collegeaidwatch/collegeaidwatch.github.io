@@ -1,0 +1,34 @@
+name: "Queens College"
+aliases:
+  - "CUNY"
+state: "NY"
+aidPage: "https://www.qc.cuny.edu/faid/apply-for-financial-aid-2/"
+aidEmail: "financialaid@qc.cuny.edu"
+phone: null
+contactPage: "https://www.qc.cuny.edu/faid/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/queenscollegeofficial"
+  - name: "Facebook"
+    url: "https://www.facebook.com/QueensCollege"
+  - name: "X"
+    url: "https://x.com/QC_News"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Queens College financial aid page"
+    url: "https://www.qc.cuny.edu/faid/apply-for-financial-aid-2/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

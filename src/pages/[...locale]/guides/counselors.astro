@@ -1,0 +1,43 @@
+---
+import QRCode from 'qrcode';
+import Page from '../../../layouts/Page.astro';
+import { getColleges, getStats, outage } from '../../../lib/data.ts';
+import { formatDate, link, localePaths, toLocale, translator } from '../../../i18n/index.ts';
+import { pageText } from '../../../i18n/pages.ts';
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const { counselors: p, fill } = pageText(locale);
+const stats = getStats(await getColleges());
+const home = Astro.site!.origin + (locale === 'en' ? '' : link(locale, '/'));
+const code = await QRCode.toString(home, { type: 'svg', margin: 0, color: { dark: '#1b2126', light: '#ffffff' } });
+---
+<Page locale={locale} path="/guides/counselors/" title={t('counselors.title')} description={p.description}>
+  <article class="text">
+    <h1>{p.heading}</h1>
+    <p class="intro">{p.intro}</p>
+    <div class="share">
+      <div class="code" role="img" aria-label={fill(p.qr, { home })} set:html={code} />
+      <p><strong dir="ltr">{home.replace('https://', '')}</strong><br />{fill(p.facts, { listed: stats.listed, checked: stats.checked })}</p>
+    </div>
+
+    <h2>{p.tell}</h2>
+    <ul>
+      {outage.state === 'offline' && outage.reopenExpected && <li>{fill(p.reopen, { date: formatDate(locale, outage.reopenExpected) })}</li>}
+      {outage.state !== 'offline' && <li>{p.open}</li>}
+      {p.points.map((x) => <li>{x}</li>)}
+    </ul>
+
+    <h2>{p.useful}</h2>
+    <ul>{p.links.map((x) => <li set:html={fill(x, { official: outage.officialUrl })} />)}</ul>
+    <p class="needs-js"><button type="button" class="button" id="print">{p.print}</button></p>
+  </article>
+</Page>
+<script>document.querySelector('#print')!.addEventListener('click', () => print());</script>
+<style>
+  .intro { margin-block: .6rem 1.2rem; }
+  .share { display: flex; align-items: center; gap: 1.1rem; padding-block: 1rem; border-block: 1px solid var(--line); }
+  .share p { margin: 0; overflow-wrap: anywhere; }
+  .code { flex: none; width: 6.5rem; }
+  .code :global(svg) { display: block; width: 100%; height: auto; }
+</style>

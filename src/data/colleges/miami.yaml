@@ -1,0 +1,33 @@
+name: "University of Miami"
+aliases: []
+state: "FL"
+aidPage: "https://finaid.miami.edu/"
+aidEmail: "newstudentaid@miami.edu"
+phone: "305-284-6000"
+contactPage: "https://finaid.miami.edu/resources/contact-us/index.html"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/univmiami"
+  - name: "Facebook"
+    url: "https://www.facebook.com/UniversityofMiami"
+  - name: "X"
+    url: "https://x.com/univmiami"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "A student reports that the University of Miami will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."
+sources:
+  - title: "The University of Miami financial aid page"
+    url: "https://finaid.miami.edu/"
+verification:
+  type: "student"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "A student reports that the University of Miami will not penalize delays caused by the outage. We have not found the college's exact wording yet, so confirm this with the aid office."

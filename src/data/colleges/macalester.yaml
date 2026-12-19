@@ -1,0 +1,31 @@
+name: "Macalester College"
+aliases: []
+state: "MN"
+aidPage: "https://www.macalester.edu/financial-aid/"
+aidEmail: null
+phone: null
+contactPage: "https://www.macalester.edu/financial-aid/contact/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/macalestercollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/MacalesterCollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Macalester asks applicants to wait until the form is back, then finish as soon as possible. Timing will not affect aid eligibility."
+sources:
+  - title: "Macalester College financial aid page"
+    url: "https://www.macalester.edu/financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Macalester asks applicants to wait until the form is back, then finish as soon as possible. Timing will not affect aid eligibility."

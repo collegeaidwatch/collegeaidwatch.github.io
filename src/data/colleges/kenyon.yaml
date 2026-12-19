@@ -1,0 +1,38 @@
+name: "Kenyon College"
+aliases: []
+state: "OH"
+aidPage: "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/apply-for-financial-aid/"
+aidEmail: "finaid@kenyon.edu"
+phone: "740-427-5430"
+contactPage: "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/kenyoncollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/kenyoncollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

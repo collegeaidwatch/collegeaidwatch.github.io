@@ -1,0 +1,15 @@
+name: "Grambling State University"
+state: "LA"
+aidPage: "https://www.gram.edu/finaid/faq.php"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/grambling1901"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Grambling1901"
+  - name: "X"
+    url: "https://www.x.com/grambling1901"
+contactChecked: "2026-12-19"
+status: "unchecked"

@@ -1,0 +1,34 @@
+name: "California State University, Los Angeles"
+aliases:
+  - "Cal State LA"
+state: "CA"
+aidPage: "https://www.calstatela.edu/financialaid/apply-aid"
+aidEmail: "finaid@calstatela.edu"
+phone: null
+contactPage: "https://www.calstatela.edu/financialaid/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/calstatela"
+  - name: "Facebook"
+    url: "https://www.facebook.com/CalStateLA"
+  - name: "X"
+    url: "https://x.com/calstatela"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California State University, Los Angeles financial aid page"
+    url: "https://www.calstatela.edu/financialaid/apply-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

@@ -1,0 +1,31 @@
+name: "University of Richmond"
+aliases: []
+state: "VA"
+aidPage: "https://financialaid.richmond.edu/undergraduate/apply/index.html"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/urichmond"
+  - name: "Facebook"
+    url: "https://www.facebook.com/urichmond"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Richmond says the delay will not affect your eligibility for aid. Submit the FAFSA now and the CSS Profile as soon as it is back."
+sources:
+  - title: "University of Richmond financial aid page"
+    url: "https://financialaid.richmond.edu/undergraduate/apply/index.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Richmond says the delay will not affect your eligibility for aid. Submit the FAFSA now and the CSS Profile as soon as it is back."

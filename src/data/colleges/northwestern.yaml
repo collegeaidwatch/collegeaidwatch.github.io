@@ -1,0 +1,33 @@
+name: "Northwestern University"
+aliases: []
+state: "IL"
+aidPage: "https://undergradaid.northwestern.edu/"
+aidEmail: null
+phone: "847-491-7400"
+contactPage: "https://undergradaid.northwestern.edu/help-support/contact-appointments/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Missing the priority deadline will not affect eligibility for need-based aid, but your aid offer may arrive later."
+sources:
+  - title: "Northwestern University financial aid page"
+    url: "https://undergradaid.northwestern.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "During the outage, international applicants are encouraged to submit the ISAFA form instead of the CSS Profile."
+deadlines:
+  - round: "ED"
+    date: "2026-12-01"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Missing the priority deadline will not affect eligibility for need-based aid, but your aid offer may arrive later."

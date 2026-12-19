@@ -1,0 +1,28 @@
+name: "Georgia Institute of Technology"
+aliases:
+  - "GT"
+state: "GA"
+aidPage: "https://finaid.gatech.edu/"
+aidEmail: "finaid@gatech.edu"
+phone: "404-894-4160"
+contactPage: "https://finaid.gatech.edu/contacting-our-office"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "acknowledged"
+summary: "Georgia Tech has noted the outage and says it will post updates. It has not said how late forms will be handled."
+sources:
+  - title: "Georgia Institute of Technology financial aid page"
+    url: "https://finaid.gatech.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Georgia Tech has noted the outage and says it will post updates. It has not said how late forms will be handled."

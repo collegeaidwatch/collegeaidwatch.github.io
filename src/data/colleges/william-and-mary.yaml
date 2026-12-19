@@ -1,0 +1,25 @@
+name: "William & Mary"
+aliases: []
+state: "VA"
+aidPage: "https://www.wm.edu/admission/financialaid/how-to/prospective-students/"
+aidEmail: "finaid@wm.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: "Closed until January 1"
+status: "no_statement"
+summary: ""
+sources: []
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""

@@ -1,0 +1,32 @@
+name: "Bates College"
+aliases: []
+state: "ME"
+aidPage: "https://www.bates.edu/financial-services/"
+aidEmail: "sfs@bates.edu"
+phone: "207-786-6096"
+contactPage: "https://www.bates.edu/financial-services/contact-information/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/batescollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/batescollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "wait"
+summary: "Bates says applicants do not need to send anything right now. It will tell applicants when the service is back."
+sources: []
+verification:
+  type: "email"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_statement"
+    summary: ""
+  - date: "2026-12-19"
+    status: "wait"
+    summary: "Bates says applicants do not need to send anything right now. It will tell applicants when the service is back."

@@ -1,0 +1,35 @@
+name: "Syracuse University"
+aliases: []
+state: "NY"
+aidPage: "https://financialaid.syr.edu/whoareyou/incomingfirstyearstudents/"
+aidEmail: null
+phone: "315-443-1513"
+contactPage: "https://financialaid.syr.edu/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Syracuse moved its CSS Profile deadline to January 15 for Early Decision II and Regular Decision."
+sources:
+  - title: "Syracuse University financial aid page"
+    url: "https://financialaid.syr.edu/whoareyou/incomingfirstyearstudents/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "ED2"
+  - "RD"
+newDeadline: "2027-01-15"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED2"
+    date: "2027-01-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Syracuse moved its CSS Profile deadline to January 15 for Early Decision II and Regular Decision."

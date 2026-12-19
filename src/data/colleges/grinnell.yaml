@@ -1,0 +1,31 @@
+name: "Grinnell College"
+aliases: []
+state: "IA"
+aidPage: "https://www.grinnell.edu/admission/financial-aid/apply-aid"
+aidEmail: "finaid@grinnell.edu"
+phone: null
+contactPage: "https://www.grinnell.edu/admission/financial-aid/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/grinnellcollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/grinnellcollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Submitting aid materials late because of the outage will not affect admission or aid. Early Decision applicants can ask Grinnell to use its net price calculator instead of waiting."
+sources:
+  - title: "Grinnell College financial aid page"
+    url: "https://www.grinnell.edu/admission/financial-aid/apply-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "International applicants in every round should submit the ISAFA form on their Grinnell status page instead of the CSS Profile."
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Submitting aid materials late because of the outage will not affect admission or aid. Early Decision applicants can ask Grinnell to use its net price calculator instead of waiting."

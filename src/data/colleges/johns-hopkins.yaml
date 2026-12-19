@@ -1,0 +1,32 @@
+name: "Johns Hopkins University"
+aliases:
+  - "JHU"
+state: "MD"
+aidPage: "https://apply.jhu.edu/tuition-aid/how-to-apply-for-financial-aid/"
+aidEmail: "finaidsupport@jhu.edu"
+phone: "410-516-8028"
+contactPage: "https://sfs.jhu.edu/contact-student-financial-support/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/jhuadmissions"
+  - name: "Facebook"
+    url: "https://www.facebook.com/jhu.admissions"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "accepting_late"
+summary: "Johns Hopkins will accept the CSS Profile and tax documents once services return, without penalty."
+sources:
+  - title: "Johns Hopkins University financial aid page"
+    url: "https://apply.jhu.edu/tuition-aid/how-to-apply-for-financial-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "accepting_late"
+    summary: "Johns Hopkins will accept the CSS Profile and tax documents once services return, without penalty."

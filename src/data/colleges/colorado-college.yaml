@@ -1,0 +1,37 @@
+name: "Colorado College"
+aliases: []
+state: "CO"
+aidPage: "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/"
+aidEmail: "financialaid@coloradocollege.edu"
+phone: "800-260-6458"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/coloradocollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/coloradocollege"
+  - name: "X"
+    url: "https://x.com/coloradocollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Colorado College gave Early Action applicants until December 10. It has not posted a newer date for them."
+sources:
+  - title: "Colorado College financial aid page"
+    url: "https://www.coloradocollege.edu/offices/sfs/prospective-student-deadlines/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "EA"
+newDeadline: "2026-12-10"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "EA"
+    date: "2026-12-10"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Colorado College gave Early Action applicants until December 10. It has not posted a newer date for them."

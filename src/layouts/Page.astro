@@ -1,0 +1,89 @@
+---
+import '../styles/site.css';
+import { CONTACT_EMAIL, COUNTER_URL, REPORT_URL, REPO_URL, SITE_NAME } from '../config.ts';
+import { LOCALES, active, formatDate, link, translator, type Key, type Locale } from '../i18n/index.ts';
+import { outage } from '../lib/data.ts';
+
+interface Props { locale: Locale; title: string; description: string; path: string; image?: string }
+const { locale, title, description, path, image = '/og/default.png' } = Astro.props;
+const t = translator(locale);
+const url = (l: Locale) => new URL(link(l, path), Astro.site).href;
+const nav: [Key, string][] = [
+  ['nav.colleges', '/colleges/'], ['nav.my', '/my/'], ['nav.email', '/email/'], ['nav.now', '/guides/what-to-do-now/'],
+  ['nav.scams', '/guides/avoid-scams/'],
+];
+const more: [Key, string][] = [
+  ['nav.about', '/guides/about/'], ['footer.updates', '/updates/'], ['footer.ready', '/guides/get-ready/'], ['footer.intl', '/guides/international/'],
+  ['footer.counselors', '/guides/counselors/'], ['footer.terms', '/guides/terms/'],
+  ...(REPORT_URL ? [['report.title', '/report/'] as [Key, string]] : []),
+];
+const fullTitle = `${title} | ${SITE_NAME}`;
+---
+<!doctype html>
+<html lang={locale} dir={LOCALES[locale].dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url(locale)} />
+    {active.length > 1 && active.map((l) => <link rel="alternate" hreflang={l} href={url(l)} />)}
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url(locale)} />
+    <meta property="og:image" content={new URL(image, Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1b2126" />
+    <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href="/updates.xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t('skip')}</a>
+    <header>
+      <div class="top"><div class="wrap">
+        <a class="name" href={link(locale, '/')}>{SITE_NAME}</a>
+        <nav aria-label={t('nav.label')}>
+          <ul>{nav.map(([key, href]) => <li><a href={link(locale, href)} aria-current={path === href ? 'page' : undefined}>{t(key)}</a></li>)}</ul>
+        </nav>
+        {active.length > 1 && path !== '/404/' && <details class="lang no-print">
+          <summary><span class="hide">{t('lang.label')}: </span>{LOCALES[locale].name}</summary>
+          <ul>{active.filter((l) => l !== locale).map((l) => <li><a href={link(l, path)} lang={l} dir={LOCALES[l].dir} hreflang={l} data-lang={l}>{LOCALES[l].name}</a></li>)}</ul>
+        </details>}
+      </div></div>
+    {locale === 'en' && active.length > 1 && path !== '/404/' && <div class="offer no-print">
+      {active.filter((l) => l !== 'en').map((l) => <p class="wrap" hidden lang={l} dir={LOCALES[l].dir} data-offer={l}><a href={link(l, path)} hreflang={l}>{translator(l)('lang.offer')}</a></p>)}
+    </div>}
+    <div class="notice">
+      <p class="wrap">
+        {outage.state === 'offline' && <><strong>{t('banner.offline')}</strong>{' '}{outage.reopenExpected ? t('banner.reopen', { date: formatDate(locale, outage.reopenExpected) }) : t('banner.noDate')}</>}
+        {outage.state === 'restored' && <strong>{t('banner.restored', { date: formatDate(locale, outage.restoredOn!) })}</strong>}
+        {outage.state === 'archived' && <strong>{t('banner.archived', { date: formatDate(locale, outage.restoredOn!) })}</strong>}
+        {' '}<a href={outage.officialUrl}>{t('banner.link')}</a>
+      </p>
+    </div>
+    </header>
+    <main id="main" class="wrap"><slot /></main>
+    <footer>
+      <div class="wrap">
+        <nav aria-label={t('footer.more')}><ul>{more.map(([key, href]) => <li><a href={link(locale, href)} aria-current={path === href ? 'page' : undefined}>{t(key)}</a></li>)}</ul></nav>
+        <p class="text">{t('disclaimer')}</p>
+        {(REPO_URL || CONTACT_EMAIL) && <p>
+          {CONTACT_EMAIL && <a href={`mailto:${CONTACT_EMAIL}`}>{t('footer.contact')}</a>}
+          {REPO_URL && CONTACT_EMAIL && ' · '}
+          {REPO_URL && <a href={REPO_URL}>{t('footer.source')}</a>}
+        </p>}
+      </div>
+    </footer>
+    {active.length > 1 && <script>import '../scripts/language.ts';</script>}
+    {COUNTER_URL && <script>
+      import { countPage } from '../scripts/count.ts';
+      countPage();
+    </script>}
+  </body>
+</html>

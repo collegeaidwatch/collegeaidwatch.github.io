@@ -1,0 +1,31 @@
+name: "Dickinson College"
+aliases: []
+state: "PA"
+aidPage: "https://www.dickinson.edu/info/20081/financial_aid/1116/prospective_first_year_applicants"
+aidEmail: "finaid@dickinson.edu"
+phone: "717-245-1308"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/dickinsoncollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/Dickinson-College-6628797891"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "extended"
+summary: "Early Decision II and Regular Decision applicants should finish within 5 days of the CSS Profile's return. Missing priority deadlines will not affect eligibility for need-based aid."
+sources:
+  - title: "Dickinson College financial aid page"
+    url: "https://www.dickinson.edu/info/20081/financial_aid/1116/prospective_first_year_applicants"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: "Dickinson also accepts the International Student Financial Aid Application (ISFAA) from students who cannot complete the CSS Profile."
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Early Decision II and Regular Decision applicants should finish within 5 days of the CSS Profile's return. Missing priority deadlines will not affect eligibility for need-based aid."

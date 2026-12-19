@@ -1,0 +1,30 @@
+name: "University of Colorado Boulder"
+aliases:
+  - "CU Boulder"
+state: "CO"
+aidPage: "https://www.colorado.edu/financialaid/apply-aid"
+aidEmail: null
+phone: "303-492-5091"
+contactPage: "https://www.colorado.edu/financialaid/contact"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/futurebuffs"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Colorado Boulder financial aid page"
+    url: "https://www.colorado.edu/financialaid/apply-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

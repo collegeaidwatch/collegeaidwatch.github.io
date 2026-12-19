@@ -1,0 +1,32 @@
+name: "University of Illinois Chicago"
+aliases:
+  - "UIC"
+state: "IL"
+aidPage: "https://financialaid.uic.edu/aid-process/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.uic.edu/contact-us/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/UICStudentAid"
+  - name: "X"
+    url: "https://x.com/UICStudentAid"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Illinois Chicago financial aid page"
+    url: "https://financialaid.uic.edu/aid-process/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

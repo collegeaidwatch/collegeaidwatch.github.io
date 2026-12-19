@@ -1,0 +1,33 @@
+name: "Quinnipiac University"
+aliases: []
+state: "CT"
+aidPage: "https://www.qu.edu/paying-for-college/undergraduate/faq/"
+aidEmail: "finaid@qu.edu"
+phone: null
+contactPage: "https://www.qu.edu/paying-for-college/undergraduate/contact-undergraduate-financial-aid/"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/quinnipiacu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/QuinnipiacUniversity"
+  - name: "X"
+    url: "https://x.com/quinnipiacu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "Quinnipiac does not require the CSS Profile. Submit the FAFSA."
+sources:
+  - title: "Quinnipiac University financial aid page"
+    url: "https://www.qu.edu/paying-for-college/undergraduate/faq/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Quinnipiac does not require the CSS Profile. Submit the FAFSA."

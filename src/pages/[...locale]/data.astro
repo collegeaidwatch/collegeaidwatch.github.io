@@ -1,0 +1,56 @@
+---
+import Page from '../../layouts/Page.astro';
+import { STATUSES } from '../../lib/schema.ts';
+import { localePaths, toLocale, translator } from '../../i18n/index.ts';
+export const getStaticPaths = localePaths;
+const locale = toLocale(Astro.params.locale);
+const t = translator(locale);
+const base = Astro.site!.origin;
+const fields = [
+  ['id', 'The short code in the college’s page address. It does not change.'],
+  ['status', 'One of the codes in the list below.'],
+  ['summary', 'The policy in our words, not a quote.'],
+  ['applies_to_rounds', 'ED, ED2, EA, REA or RD. Empty means the college did not limit it.'],
+  ['international', 'included, excluded or not_stated.'],
+  ['deadlines', 'Aid deadlines for first-year applicants, when we know them.'],
+  ['verification', 'official (the college’s page), email (an official email) or student (not confirmed). Empty if not checked.'],
+  ['last_verified', 'The day a person last checked it.'],
+  ['sources', 'Links to the official pages.'],
+];
+---
+<Page locale={locale} path="/data/" title={t('data.title')} description={t('data.description')}>
+  <article class="text" lang="en" dir="ltr">
+    <h1>{t('data.title')}</h1>
+    <p class="intro">Every policy on this site, with its source and the date we checked it. Free to use for reporting, research or your own project.</p>
+    <dl>
+      <div><dt><a href="/data/colleges.json">colleges.json</a></dt><dd>All colleges, with sources and history</dd></div>
+      <div><dt><a href="/data/colleges.csv">colleges.csv</a></dt><dd>The same list for a spreadsheet</dd></div>
+      <div><dt><a href="/data/history.csv">history.csv</a></dt><dd>Every published change, one per row</dd></div>
+      <div><dt><a href="/updates.xml">updates.xml</a></dt><dd>RSS feed of policy changes</dd></div>
+    </dl>
+
+    <h2>Using it in code</h2>
+    <p>These are plain files, with no key and no sign-up. They change when the site is published, at most a few times a day, so one request an hour is plenty.</p>
+    <pre tabindex="0"><code>{`const url = '${base}/data/colleges.json';
+const { colleges } = await (await fetch(url)).json();
+const extended = colleges.filter(c => c.status === 'extended');`}</code></pre>
+
+    <h2>Fields</h2>
+    <dl>{fields.map(([name, text]) => <div><dt><code>{name}</code></dt><dd>{text}</dd></div>)}</dl>
+
+    <h2>Status codes</h2>
+    <dl>{STATUSES.map((s) => <div><dt><code>{s}</code></dt><dd>{t(`status.${s}`)}</dd></div>)}</dl>
+
+    <h2>License</h2>
+    <p>The data is under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. You can reuse it if you credit College Aid Watch and link to this site. Please show the check date beside each policy, because policies change.</p>
+  </article>
+</Page>
+<style>
+  .intro { margin-block: .6rem 1.2rem; }
+  dl { border-block-start: 1px solid var(--line); margin-block: 0 1rem; }
+  dl div { display: grid; gap: 0 1.5rem; padding-block: .55rem; border-block-end: 1px solid var(--line); }
+  dd { margin: 0; }
+  code { font-size: .9375rem; overflow-wrap: anywhere; }
+  pre { overflow-x: auto; padding: .8rem 1rem; background: var(--shade); line-height: 1.5; }
+  @media (min-width: 30rem) { dl div { grid-template-columns: 11rem 1fr; } }
+</style>

@@ -1,0 +1,28 @@
+name: "Northern Arizona University"
+aliases:
+  - "NAU"
+state: "AZ"
+aidPage: "https://nau.edu/financial-aid/undergraduate-instructions/"
+aidEmail: "financial.aid@nau.edu"
+phone: "928-523-4951"
+contactPage: "https://nau.edu/financial-aid/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "Northern Arizona asks for the FAFSA. Only students who cannot complete the FAFSA can file the CSS Profile instead."
+sources:
+  - title: "Northern Arizona University financial aid page"
+    url: "https://nau.edu/financial-aid/undergraduate-instructions/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "Northern Arizona asks for the FAFSA. Only students who cannot complete the FAFSA can file the CSS Profile instead."

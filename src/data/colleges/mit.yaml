@@ -1,0 +1,28 @@
+name: "Massachusetts Institute of Technology"
+aliases:
+  - "MIT"
+state: "MA"
+aidPage: "https://sfs.mit.edu/"
+aidEmail: "sfs@mit.edu"
+phone: "617-258-8600"
+contactPage: "https://sfs.mit.edu/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "MIT will not penalize anyone for a late aid application, and you do not need to request an extension."
+sources:
+  - title: "Massachusetts Institute of Technology financial aid page"
+    url: "https://sfs.mit.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "MIT will not penalize anyone for a late aid application, and you do not need to request an extension."

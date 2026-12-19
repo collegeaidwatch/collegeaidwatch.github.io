@@ -1,0 +1,33 @@
+name: "Pomona College"
+aliases: []
+state: "CA"
+aidPage: "https://www.pomona.edu/financial-aid"
+aidEmail: "financial.aid@pomona.edu"
+phone: "909-621-8205"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/pomonafinaid"
+  - name: "Facebook"
+    url: "https://www.facebook.com/pomonacollege"
+  - name: "X"
+    url: "https://x.com/pomonacollege"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Pomona will not penalize delays related to the outage. You will be considered once all materials arrive."
+sources:
+  - title: "Pomona College financial aid page"
+    url: "https://www.pomona.edu/financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Pomona will not penalize delays related to the outage. You will be considered once all materials arrive."

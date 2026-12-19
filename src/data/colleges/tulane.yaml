@@ -1,0 +1,31 @@
+name: "Tulane University"
+aliases: []
+state: "LA"
+aidPage: "https://financialaid.tulane.edu/apply/aid/css-profile"
+aidEmail: "finaid@tulane.edu"
+phone: null
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: "Closed December 21 to January 3"
+status: "extended"
+summary: "Tulane moved its Early Action CSS Profile priority deadline to January 5."
+sources:
+  - title: "Tulane University financial aid page"
+    url: "https://financialaid.tulane.edu/apply/aid/css-profile"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds:
+  - "EA"
+newDeadline: "2027-01-05"
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "EA"
+    date: "2027-01-05"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Tulane moved its Early Action CSS Profile priority deadline to January 5."

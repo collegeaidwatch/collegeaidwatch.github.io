@@ -1,0 +1,33 @@
+name: "Clemson University"
+aliases: []
+state: "SC"
+aidPage: "https://www.clemson.edu/admissions/undergraduate-admissions/afford.html"
+aidEmail: null
+phone: null
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/clemsonuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/clemsonuniv"
+  - name: "X"
+    url: "https://x.com/clemsonuniv"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Clemson University financial aid page"
+    url: "https://www.clemson.edu/admissions/undergraduate-admissions/afford.html"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

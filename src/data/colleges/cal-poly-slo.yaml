@@ -1,0 +1,29 @@
+name: "California Polytechnic State University, San Luis Obispo"
+aliases:
+  - "Cal Poly"
+  - "SLO"
+state: "CA"
+aidPage: "https://www.calpoly.edu/financial-aid/apply-for-financial-aid"
+aidEmail: "financialaid@calpoly.edu"
+phone: "805-756-2927"
+contactPage: null
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "California Polytechnic State University, San Luis Obispo financial aid page"
+    url: "https://www.calpoly.edu/financial-aid/apply-for-financial-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

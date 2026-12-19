@@ -1,0 +1,40 @@
+name: "Lafayette College"
+aliases: []
+state: "PA"
+aidPage: "https://admissions.lafayette.edu/financial-aid/"
+aidEmail: "financialaid@lafayette.edu"
+phone: "610-330-5055"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/lafayettecollege"
+  - name: "Facebook"
+    url: "https://www.facebook.com/LafayetteCollege.edu"
+  - name: "X"
+    url: "https://x.com/LafCol"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Lafayette says no applicant will be disadvantaged by delays from the outage. It will be flexible with aid deadlines and documents."
+sources: []
+verification:
+  type: "email"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines:
+  - round: "ED"
+    date: "2026-11-15"
+    for: "all"
+  - round: "RD"
+    date: "2027-01-15"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "acknowledged"
+    summary: "Lafayette has posted outage updates but has not said how late forms will be handled."
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Lafayette says no applicant will be disadvantaged by delays from the outage. It will be flexible with aid deadlines and documents."

@@ -1,0 +1,33 @@
+name: "Morgan State University"
+aliases: []
+state: "MD"
+aidPage: "https://www.morgan.edu/office-of-financial-aid/applying-for-aid"
+aidEmail: "finaid@morgan.edu"
+phone: "443-885-3170"
+contactPage: null
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/morganstateu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/morganstateu"
+  - name: "X"
+    url: "https://www.x.com/morganstateu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Morgan State University financial aid page"
+    url: "https://www.morgan.edu/office-of-financial-aid/applying-for-aid"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

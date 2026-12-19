@@ -1,0 +1,34 @@
+name: "Duke University"
+aliases: []
+state: "NC"
+aidPage: "https://financialaid.duke.edu/"
+aidEmail: "finaid@duke.edu"
+phone: "919-684-6225"
+contactPage: "https://financialaid.duke.edu/contact-us/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Duke says a late CSS Profile will not affect how much aid you can get. It calls its listed aid deadlines soft, and says the outage will not affect admission decisions."
+sources: []
+verification:
+  type: "email"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: "Foreign nationals admitted in Early Decision will not complete the CSS Profile. Duke will email them a link to its own application."
+deadlines:
+  - round: "ED"
+    date: "2026-11-03"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "extended"
+    summary: "Duke is extending its CSS Profile and IDOC deadline. It has not given a new date. It says the delay will not affect admission or aid."
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Duke says a late CSS Profile will not affect how much aid you can get. It calls its listed aid deadlines soft, and says the outage will not affect admission decisions."

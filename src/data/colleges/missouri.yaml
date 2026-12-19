@@ -1,0 +1,28 @@
+name: "University of Missouri"
+aliases:
+  - "Mizzou"
+state: "MO"
+aidPage: "https://financialaid.missouri.edu/applying-for-aid/"
+aidEmail: null
+phone: null
+contactPage: "https://financialaid.missouri.edu/contact/"
+social: []
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Missouri financial aid page"
+    url: "https://financialaid.missouri.edu/applying-for-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

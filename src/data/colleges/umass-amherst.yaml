@@ -1,0 +1,28 @@
+name: "University of Massachusetts Amherst"
+aliases:
+  - "UMass"
+state: "MA"
+aidPage: "https://www.umass.edu/financialaid/financial-aid-services"
+aidEmail: null
+phone: null
+contactPage: null
+social: []
+contactChecked: null
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "University of Massachusetts Amherst financial aid page"
+    url: "https://www.umass.edu/financialaid/financial-aid-services"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

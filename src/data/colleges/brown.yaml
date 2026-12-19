@@ -1,0 +1,39 @@
+name: "Brown University"
+aliases: []
+state: "RI"
+aidPage: "https://finaid.brown.edu/"
+aidEmail: "financial_aid@brown.edu"
+phone: "401-863-2721"
+contactPage: "https://finaid.brown.edu/contact-us"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/brownu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/BrownUniversity"
+  - name: "X"
+    url: "https://x.com/BrownUniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "no_penalty"
+summary: "Brown says applicants will not be penalized for delays caused by the outage."
+sources:
+  - title: "Brown University financial aid page"
+    url: "https://finaid.brown.edu/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "included"
+internationalNote: "The same notice appears on Brown's page for international first-year applicants."
+deadlines:
+  - round: "ED"
+    date: "2026-11-02"
+    for: "all"
+  - round: "RD"
+    date: "2027-02-01"
+    for: "all"
+history:
+  - date: "2026-12-19"
+    status: "no_penalty"
+    summary: "Brown says applicants will not be penalized for delays caused by the outage."

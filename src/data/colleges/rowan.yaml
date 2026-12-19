@@ -1,0 +1,31 @@
+name: "Rowan University"
+aliases: []
+state: "NJ"
+aidPage: "https://sites.rowan.edu/financial-aid/incoming-students/"
+aidEmail: null
+phone: null
+contactPage: "https://sites.rowan.edu/financial-aid/contact/"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/rowanuniversity"
+  - name: "Facebook"
+    url: "https://www.facebook.com/RowanUniversity"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Rowan University financial aid page"
+    url: "https://sites.rowan.edu/financial-aid/incoming-students/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

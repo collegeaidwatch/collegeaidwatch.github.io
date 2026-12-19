@@ -1,0 +1,34 @@
+name: "Florida International University"
+aliases:
+  - "FIU"
+state: "FL"
+aidPage: "https://onestop.fiu.edu/finances/applying-for-aid/"
+aidEmail: "onestop@fiu.edu"
+phone: "305-348-7272"
+contactPage: "https://onestop.fiu.edu/contact/index.html"
+social:
+  - name: "Instagram"
+    url: "https://www.instagram.com/fiuinstagram"
+  - name: "Facebook"
+    url: "https://www.facebook.com/floridainternational"
+  - name: "X"
+    url: "https://x.com/fiu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Florida International University financial aid page"
+    url: "https://onestop.fiu.edu/finances/applying-for-aid/"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."

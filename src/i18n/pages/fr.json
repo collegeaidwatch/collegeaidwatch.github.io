@@ -1,0 +1,59 @@
+{
+  "ready": {
+    "intro": "Réunissez vos documents dès maintenant pour remplir le formulaire rapidement à son retour.",
+    "legend": "Cochez chaque question si votre réponse est oui",
+    "note": "Vos réponses modifient la liste ci-dessous. Elles ne sont ni enregistrées ni envoyées.",
+    "list": "Votre liste",
+    "source": "Le premier groupe suit la <a href=\"https://cssprofile.collegeboard.org/help-center/what-documents-do-i-need-complete-css-profile\">liste de documents de College Board</a>. Les autres groupes contiennent ce que les universités peuvent demander. Chacune décide, alors vérifiez sur son site.",
+    "keep": "<strong>Gardez ces documents chez vous pour l'instant.</strong> Envoyez-les uniquement par le formulaire officiel ou par le portail de l'université. <a href=\"{base}/guides/avoid-scams/\">Comment repérer une arnaque</a>",
+    "questions": {
+      "apart": "Vos parents sont-ils divorcés, séparés, ou n'ont-ils jamais été mariés ensemble ?",
+      "business": "Un de vos parents possède-t-il une entreprise ou une ferme ?",
+      "abroad": "Votre famille gagne-t-elle de l'argent ou paie-t-elle des impôts hors des États-Unis ?",
+      "siblings": "Un frère ou une sœur sera-t-il à l'université l'année prochaine ?",
+      "independent": "Subvenez-vous seul à vos besoins, ou avez-vous été placé en famille d'accueil ou sans parents ?",
+      "changed": "Les revenus de votre famille ont-ils baissé, ou avez-vous eu de grosses dépenses médicales ?"
+    },
+    "groups": {
+      "core": ["Pour tout le monde", "Votre dernière déclaration d'impôts fédérale américaine avec toutes ses annexes, si vous en avez fait une", "La dernière déclaration d'impôts fédérale américaine de vos parents avec toutes ses annexes, dans la plupart des cas", "Les formulaires W-2 et les autres preuves de revenus de cette année", "Les preuves de revenus et d'aides non imposables", "Les relevés bancaires", "Les documents sur l'épargne, les placements, les biens immobiliers et les autres biens", "La liste de vos universités et de leurs dates limites d'aide"],
+      "apart": ["Parents qui ne vivent pas ensemble", "Demandez à chaque université si elle a besoin des informations des deux parents", "Les coordonnées de votre autre parent, qui devra peut-être remplir son propre formulaire", "Si vous n'avez aucun contact avec ce parent, demandez à chaque université comment obtenir une dispense (waiver). Faites-le tôt", "Les preuves de pension alimentaire versée ou reçue"],
+      "business": ["Entreprise ou ferme", "Les déclarations fiscales de l'entreprise ou de la ferme", "Une estimation récente de la valeur de l'entreprise ou de la ferme et de ses dettes", "Demandez à chaque université si elle veut un formulaire de plus pour l'entreprise ou la ferme"],
+      "abroad": ["Revenus hors des États-Unis", "Les documents fiscaux ou les preuves de revenus de ce pays. S'il n'y a pas de déclaration d'impôts, demandez à l'université ce qu'elle accepte, par exemple une lettre de l'employeur", "Les traductions en anglais. Demandez à l'université si elles doivent être certifiées", "Les montants dans la monnaie d'origine"],
+      "siblings": ["Frères et sœurs à l'université", "Le nom de chaque université et ce que votre famille pense payer", "Les lettres d'aide financière qu'ils ont reçues"],
+      "independent": ["Si vous subvenez seul à vos besoins", "Les papiers qui montrent votre situation, comme une lettre d'un tribunal ou des services de placement", "Demandez à chaque université ce qu'il lui faut si vous ne pouvez pas donner d'informations sur un parent"],
+      "changed": ["Baisse de revenus ou grosses dépenses", "Une preuve du changement, comme une lettre sur la perte d'un emploi", "Les factures médicales ou autres grosses factures que l'assurance n'a pas couvertes", "Demandez à chaque université comment lui signaler une situation particulière"]
+    }
+  },
+  "intl": {
+    "intro": "La plupart des étudiants internationaux n'ont pas droit à l'aide du gouvernement américain. L'argent de l'université compte donc davantage, et beaucoup d'universités utilisent le CSS Profile pour décider qui le reçoit. Cette panne est donc plus difficile pour vous.",
+    "todo": "Que faire",
+    "steps": [
+      "<strong>Ne supposez pas qu'une règle vous concerne.</strong> Certaines universités en ont écrit une seulement pour les candidats américains.",
+      "<strong>Demandez votre date limite.</strong> Celle des candidats internationaux peut être plus tôt que celle des candidats américains.",
+      "<strong>Demandez s'il existe un autre formulaire.</strong> Certaines universités acceptent leur propre formulaire ou une autre demande.",
+      "<strong>Renseignez-vous sur les traductions.</strong> Demandez si les documents de votre famille doivent être en anglais et qui peut les traduire.",
+      "<strong>Gardez la réponse.</strong> C'est votre preuve si une question se pose plus tard."
+    ],
+    "write": "Écrire à une université",
+    "choose": "Choisissez « International » sur cette page : l'e-mail demandera si la règle vous concerne.",
+    "mention": "Universités qui parlent des étudiants internationaux",
+    "none": "Nous n'en avons encore confirmé aucune. Les universités apparaissent ici une fois leurs pages officielles vérifiées.",
+    "helpTitle": "Aide officielle et gratuite",
+    "help": "<a href=\"https://educationusa.state.gov/\">EducationUSA</a> est un réseau du gouvernement américain qui conseille les étudiants dans de nombreux pays. Son site donne la liste de ses centres.",
+    "scam": "Personne ne peut vous vendre un accès anticipé au CSS Profile. <a href=\"{base}/guides/avoid-scams/\">Comment repérer une arnaque</a>"
+  },
+  "counselors": {
+    "description": "Une fiche d'une page sur la panne du CSS Profile, à partager ou à imprimer pour les conseillers.",
+    "heading": "Panne du CSS Profile : aider vos élèves",
+    "intro": "College Aid Watch est une liste gratuite de ce que les universités ont dit sur les CSS Profiles en retard. Chaque règle renvoie à la page de l'université et indique la date de notre vérification.",
+    "qr": "Code QR vers {home}",
+    "facts": "{listed} universités dans la liste, {checked} vérifiées pour le moment. Gratuit, sans compte et sans publicité.",
+    "tell": "À dire à vos élèves",
+    "reopen": "College Board prévoit de rouvrir le CSS Profile le {date}. Cette date peut changer.",
+    "open": "Le CSS Profile est de nouveau ouvert.",
+    "points": ["Vérifiez la règle de chaque université. Elles ne sont pas toutes identiques.", "Si une université n'a rien dit, écrivez à son bureau d'aide financière et gardez la réponse.", "La FAFSA est un formulaire distinct du gouvernement américain. Les élèves qui y ont droit doivent quand même la remplir.", "N'utilisez pas les liens des messages qui disent venir de College Board. Tapez collegeboard.org dans le navigateur.", "Réunissez dès maintenant les documents sur les impôts et les revenus. Ne les envoyez pas par e-mail."],
+    "useful": "Pages utiles",
+    "links": ["<a href=\"{base}/colleges/\">Toutes les universités</a>", "<a href=\"{base}/my/\">Ma liste</a> : un élève peut y réunir ses universités, imprimer la liste ou vous en envoyer le lien", "<a href=\"{base}/email/\">Aide à la rédaction d'un e-mail</a>", "<a href=\"{base}/guides/international/\">Candidats internationaux</a>", "<a href=\"{official}\">L'annonce officielle de College Board</a>"],
+    "print": "Imprimer cette page"
+  }
+}

@@ -1,0 +1,34 @@
+name: "Louisiana State University"
+aliases:
+  - "LSU"
+state: "LA"
+aidPage: "https://www.lsu.edu/financialaid/application-process.php"
+aidEmail: "financialaid@lsu.edu"
+phone: "225-578-3103"
+contactPage: "https://www.lsu.edu/financialaid/contact/index.php"
+social:
+  - name: "Instagram"
+    url: "https://instagram.com/lsu"
+  - name: "Facebook"
+    url: "https://www.facebook.com/geauxlsu"
+  - name: "X"
+    url: "https://x.com/lsu"
+contactChecked: "2026-12-19"
+officeClosed: null
+status: "not_required"
+summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
+sources:
+  - title: "Louisiana State University financial aid page"
+    url: "https://www.lsu.edu/financialaid/application-process.php"
+verification:
+  type: "official"
+  date: "2026-12-19"
+rounds: []
+newDeadline: null
+international: "not_stated"
+internationalNote: null
+deadlines: []
+history:
+  - date: "2026-12-19"
+    status: "not_required"
+    summary: "The college's aid pages ask for the FAFSA and do not mention the CSS Profile."
