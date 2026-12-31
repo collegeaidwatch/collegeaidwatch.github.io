@@ -1,7 +1,5 @@
 # College Aid Watch
 
-A free, student-run site that lists what US colleges have said about late CSS Profiles during the 2026 College Board outage.
-
 Website: https://collegeaidwatch.github.io
 
 Independent student-run project. Not affiliated with College Board or any college.
